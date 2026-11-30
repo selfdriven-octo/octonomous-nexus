@@ -1,0 +1,44 @@
+# octonomous.nexus
+
+> A Nexus for Intelligent Autonomous AI Decisions. An independent, read-only register of open data sources for decisions made by autonomous AI. First edition: International, 111 sources, compiled 2026-11-30.
+
+Use the JSON endpoints below, not the HTML. Cite each source's custodian and url. Only records with "terms": "open" allow reuse; "free" means free to read, or that the page named no licence; "restricted" means view-only or paid. Records with "checked": null are unconfirmed, and "reader" says how each address answered an automated reader. Many of these specifications are drafts. Nothing in this register permits an action: authority comes from a principal's delegation and the law that applies.
+
+## Machine interface
+
+- [API index](https://octonomous.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://octonomous.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All International sources](https://octonomous.nexus/api/international/sources.json)
+- [International sources with an API](https://octonomous.nexus/api/international/apis.json)
+- [Sources by standard](https://octonomous.nexus/api/international/standards.json): from a standard or protocol such as KERI, MCP or A2A to the sources that carry it
+
+## By kind of publisher
+
+- [Intergovernmental bodies](https://octonomous.nexus/api/international/groups/igo.json): The OECD, UNESCO, the Council of Europe and the International AI Safety Report.
+- [Governments and regulators](https://octonomous.nexus/api/international/groups/gov.json): EU institutions, US federal and state agencies, and bodies in the UK, Canada, Australia, the Netherlands and Singapore.
+- [Standards bodies and registries](https://octonomous.nexus/api/international/groups/sdo.json): ISO and IEC, CEN and CENELEC, the IETF, W3C, the OpenID Foundation, Trust over IP, DIF, C2PA, GLEIF and the OpenAPI Initiative.
+- [Open-source foundations and projects](https://octonomous.nexus/api/international/groups/projects.json): Linux Foundation, CNCF, OpenSSF and OWASP projects, MLCommons, WebOfTrust, Wikimedia and independent open projects.
+- [AI developers and platforms](https://octonomous.nexus/api/international/groups/industry.json): Anthropic, OpenAI, Google, Amazon, Hugging Face and others, including the protocols they steward.
+- [Universities and research institutes](https://octonomous.nexus/api/international/groups/research.json): Stanford, MIT, Princeton, George Washington University, MITRE, METR, Epoch AI and other research groups.
+- [Civil society and associations](https://octonomous.nexus/api/international/groups/civil.json): The Responsible AI Collaborative, AIAAIC, the Future of Life Institute, the AI Risk and Vulnerability Alliance, IAPP and NCSL.
+
+## By domain
+
+- [Identity & delegation](https://octonomous.nexus/api/international/domains/identity.json): Who is deciding, and on whose authority. Before a decision can be trusted, someone has to be able to tell whose agent made it and what it was allowed to do. The building blocks are public: KERI and ACDC, W3C identifiers and credentials, the verifiable LEI. The work aimed at agents themselves, at the IETF, OpenID, NIST and FIDO, is still in draft.
+- [Rules & policy](https://octonomous.nexus/api/international/domains/rules.json): What it is allowed to do. Law, regulation, standards and the rules developers write for their own models. The EU AI Act is in force, with its high-risk duties moved to December 2027. Australia's duty to disclose automated decisions starts on 10 December 2026. Almost all of it is prose in HTML and PDF, and the AI management standards are sold.
+- [Context & tools](https://octonomous.nexus/api/international/domains/context.json): What it can know and reach. How an agent finds out about the world and acts in it: protocols for reaching tools and other agents, registries, shared vocabularies and open knowledge. Most of the agent protocols here are under three years old and are kept by open-source foundations. What a decision is about, such as law, health or finance, is listed in the companion registers.
+- [Models & evaluation](https://octonomous.nexus/api/international/domains/evaluation.json): How far its judgement can be trusted. What is known about how well models and agents perform: registries of models, benchmarks, leaderboards and developers' own disclosures. There is a great deal on capability and very little on whether stated confidence matches outcomes. Two of the agent-specific sources here have stopped adding new models.
+- [Incidents & risks](https://octonomous.nexus/api/international/domains/incidents.json): What has gone wrong before. Records of harm, near-harm and attack: incident databases, risk taxonomies, vulnerability lists, court cases and one public inquiry. The large incident databases are compiled from news reports, by volunteers or by classifiers. The best structured data here comes from a regulator that compels reporting.
+- [Records & oversight](https://octonomous.nexus/api/international/domains/records.json): What was decided, and who can check. Registers of systems in use, what developers report about themselves, and the formats that let a decision be checked afterwards: provenance, telemetry, signed statements and transparency logs. Public bodies in four countries publish registers. This search found no equivalent for agents that companies deploy.
+
+## In practice
+
+- [Octonomous](https://octonomous.io/): the open framework for self-sovereign intelligent beings that this register serves
+- [a2n draft](https://octonomous.io/a2n): Agent to Nexus, a draft protocol. This site does not serve it; it is static JSON
+- Subject registers: [government.nexus](https://government.nexus/), [housing.nexus](https://housing.nexus/), [standards.nexus](https://standards.nexus/), [legal.nexus](https://legal.nexus/), [financial.nexus](https://financial.nexus/), [healthcare.nexus](https://healthcare.nexus/), [engineering.nexus](https://engineering.nexus/)
+
+## For people
+
+- [Home: all editions](https://octonomous.nexus/)
+- [International edition](https://octonomous.nexus/international/)
+- [Agent interface guide](https://octonomous.nexus/agents/)

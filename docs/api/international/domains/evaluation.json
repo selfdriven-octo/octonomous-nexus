@@ -1,0 +1,556 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "evaluation",
+    "title": "Models & evaluation",
+    "question": "How far its judgement can be trusted"
+  },
+  "count": 18,
+  "sources": [
+    {
+      "id": "hf-hub",
+      "name": "Hugging Face Hub API",
+      "custodian": "Hugging Face",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://huggingface.co/docs/hub/api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Open endpoints for the models, datasets and Spaces on the Hub, with an OpenAPI description and Python and JavaScript clients.",
+      "group": "industry",
+      "holds": [
+        "model-metadata"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Models and datasets hosted on the Hub",
+      "formats": "JSON API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Rate limits apply, and some endpoints need a paid plan."
+    },
+    {
+      "id": "epoch",
+      "name": "Epoch AI data",
+      "custodian": "Epoch AI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://epoch.ai/data",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Datasets on more than 3,700 AI models, benchmark results, compute, companies and data centres, with 16 data explorers.",
+      "group": "research",
+      "holds": [
+        "model-metadata",
+        "benchmark-results",
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Notable AI models and the resources behind them",
+      "formats": "CSV, XLSX, ZIP",
+      "licence": "Creative Commons Attribution",
+      "terms": "open",
+      "status": null,
+      "note": "Latest dataset update on the day: 30 November 2026."
+    },
+    {
+      "id": "ai-index",
+      "name": "Stanford AI Index",
+      "custodian": "Stanford HAI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://hai.stanford.edu/ai-index",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly report that tracks AI through data. The 2026 report is the latest.",
+      "group": "research",
+      "holds": [
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "AI research, performance, economy and policy worldwide",
+      "formats": "Web report",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read gives no licence and no link to the data."
+    },
+    {
+      "id": "helm",
+      "name": "HELM",
+      "custodian": "Stanford CRFM",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://crfm.stanford.edu/helm/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Holistic Evaluation of Language Models: a living benchmark that publishes its results and analysis on the web.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Language models across many scenarios and metrics",
+      "formats": "Web leaderboards",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read names no licence and no release date."
+    },
+    {
+      "id": "metr-horizons",
+      "name": "METR time horizons",
+      "custodian": "METR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://metr.org/time-horizons/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "For each model measured, the length of task, in human-expert time, at which an agent is predicted to succeed 50% or 80% of the time.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Frontier models on software, machine learning and cybersecurity tasks",
+      "formats": "Interactive chart, YAML data, analysis code",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": "stale",
+      "note": "The page says it is no longer actively updated: last updated 8 September 2026, newest model added 8 May 2026. Measurements above 16 hours are unreliable."
+    },
+    {
+      "id": "swe-bench",
+      "name": "SWE-bench",
+      "custodian": "SWE-bench team",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.swebench.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Leaderboards for agents fixing real software issues: Verified, Multimodal, Multilingual, Lite, Full and Bash Only.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Coding agents on issues from open-source repositories",
+      "formats": "Web leaderboards, datasets on Hugging Face",
+      "licence": "© SWE-bench team, all rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Latest update on the page read: May 2026."
+    },
+    {
+      "id": "lmarena",
+      "name": "LMArena leaderboard",
+      "custodian": "LMArena",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://lmarena.ai/leaderboard",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rankings of models across text, web development, vision, image, video and search arenas.",
+      "group": "industry",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Within hours",
+      "cadence": "monthly-or-faster",
+      "covers": "Models submitted to the arenas",
+      "formats": "Web leaderboards",
+      "licence": "See terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "No dataset is linked from the page read."
+    },
+    {
+      "id": "ailuminate",
+      "name": "MLCommons AILuminate",
+      "custodian": "MLCommons",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://mlcommons.org/ailuminate/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Consensus-governed AI risk benchmarks: Safety, with 12 hazard categories, and Jailbreak, with 11.",
+      "group": "projects",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI systems tested for safety and jailbreak resistance",
+      "formats": "Results pages",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Safety 1.2.1 and Jailbreak 1.1. The released benchmarks do not cover agentic systems; agent benchmarks are in development. MLCommons does not certify systems."
+    },
+    {
+      "id": "inspect",
+      "name": "Inspect and Inspect Evals",
+      "custodian": "UK AI Security Institute",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://inspect.aisi.org.uk/",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open-source framework for evaluating frontier models and agents, with more than 200 ready-made evaluations.",
+      "group": "gov",
+      "holds": [
+        "evaluation-tools",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Model and agent evaluations",
+      "formats": "Python package, GitHub",
+      "licence": "See the repository licence",
+      "terms": "free",
+      "status": null,
+      "note": "Built by the AI Security Institute and Meridian Labs."
+    },
+    {
+      "id": "arc-prize",
+      "name": "ARC Prize leaderboard",
+      "custodian": "ARC Prize Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://arcprize.org/leaderboard",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Scores on ARC-AGI-1, 2 and 3 for 127 models, set against cost per task.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "127 models on abstract reasoning tasks",
+      "formats": "Sortable table, CSV",
+      "licence": "© ARC Prize, Inc.",
+      "terms": "free",
+      "status": null,
+      "note": "ARC Prize 2026 has closed, with results due on 4 December 2026. Preview results are unofficial."
+    },
+    {
+      "id": "artificial-analysis",
+      "name": "Artificial Analysis data API",
+      "custodian": "Artificial Analysis",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://artificialanalysis.ai/documentation",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Model benchmark data through a free API.",
+      "group": "industry",
+      "holds": [
+        "benchmark-results",
+        "model-metadata"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Commercial and open models",
+      "formats": "JSON API",
+      "licence": "Free with attribution; see terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "Needs an account and a key. A fuller commercial API is offered to partners."
+    },
+    {
+      "id": "forecastbench",
+      "name": "ForecastBench",
+      "custodian": "Forecasting Research Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.forecastbench.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A benchmark of how accurately language models forecast real events, against human comparison groups, on questions with no known answer when asked.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Language models and human forecasters",
+      "formats": "Leaderboard, datasets",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The only source in this edition that scores stated forecasts against what then happened."
+    },
+    {
+      "id": "hal",
+      "name": "Holistic Agent Leaderboard (HAL)",
+      "custodian": "Princeton University",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://hal.cs.princeton.edu/",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An independent leaderboard for agents on nine benchmarks that reports cost beside accuracy, with full traces and an open-source harness.",
+      "group": "research",
+      "holds": [
+        "benchmark-results",
+        "evaluation-tools"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agents across nine benchmarks",
+      "formats": "Web leaderboards, encrypted traces, GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": "stale",
+      "note": "New-model updates are paused while the team works on reliability; the newest entries are from September 2025. Traces are published encrypted, with a script to decrypt them."
+    },
+    {
+      "id": "anthropic-transparency",
+      "name": "Anthropic Transparency Hub",
+      "custodian": "Anthropic",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.anthropic.com/transparency",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Model reports with safety summaries for Claude models, links to full system cards, and Anthropic's voluntary commitments.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Claude models",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Updated 2 October 2026."
+    },
+    {
+      "id": "openai-evals-hub",
+      "name": "OpenAI safety evaluations hub",
+      "custodian": "OpenAI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://openai.com/safety/evaluations-hub/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "OpenAI's published safety evaluation results for its models.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "failed",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "OpenAI models",
+      "formats": "Web page",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address returned an error to the reader on the day. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "gdm-model-cards",
+      "name": "Google DeepMind model cards",
+      "custodian": "Google DeepMind",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://deepmind.google/models/model-cards/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Model cards for Gemini, the generative media models, Gemini Robotics and the Gemma open models.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Google's published models",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Latest card updated 18 November 2026. Moved from modelcards.withgoogle.com."
+    },
+    {
+      "id": "oecd-catalogue",
+      "name": "OECD catalogue of tools and metrics for trustworthy AI",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://oecd.ai/en/catalogue/overview",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A browsable catalogue of tools and metrics for building and checking trustworthy AI systems.",
+      "group": "igo",
+      "holds": [
+        "evaluation-tools"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Tools and metrics submitted from many countries",
+      "formats": "Web catalogue",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The OECD says listed tools are not vetted or endorsed."
+    },
+    {
+      "id": "ai-verify",
+      "name": "AI Verify Foundation",
+      "custodian": "AI Verify Foundation",
+      "jurisdiction": "sg",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://aiverifyfoundation.sg/",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open-source AI testing framework and toolkit, Project Moonshot, a global assurance sandbox and agentic testing guidelines.",
+      "group": "projects",
+      "holds": [
+        "evaluation-tools",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Testing of AI systems, including agents",
+      "formats": "Web pages, GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Page modified 25 November 2026."
+    }
+  ]
+}

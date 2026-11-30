@@ -1,0 +1,534 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "context",
+    "title": "Context & tools",
+    "question": "What it can know and reach"
+  },
+  "count": 16,
+  "sources": [
+    {
+      "id": "mcp-spec",
+      "name": "Model Context Protocol specification",
+      "custodian": "Model Context Protocol project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://modelcontextprotocol.io/specification/latest",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "MCP",
+        "JSON-RPC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The protocol by which a model's host application reaches outside data and tools. Servers offer resources, prompts and tools over JSON-RPC 2.0.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "schema"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Hosts, clients and servers",
+      "formats": "Markdown, TypeScript schema on GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Schema version 2026-07-28, with stateless requests. The specification itself says tool descriptions should be treated as untrusted unless they come from a trusted server, and that it cannot enforce its own consent principles."
+    },
+    {
+      "id": "mcp-registry",
+      "name": "MCP Registry",
+      "custodian": "Model Context Protocol project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "MCP",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A catalogue of MCP servers for clients to discover, with an API.",
+      "group": "projects",
+      "holds": [
+        "registry"
+      ],
+      "reader": "partial",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Publicly listed MCP servers",
+      "formats": "Web list, JSON API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "In preview since 8 September 2025, with an API freeze at v0.1 announced on 24 October 2025; the repository warns of breaking changes or data resets. The server list did not load for the reader. Publishing verifies namespace ownership by GitHub login or a DNS or HTTP challenge."
+    },
+    {
+      "id": "a2a",
+      "name": "Agent2Agent (A2A) protocol",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://a2a-protocol.org/latest/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "A2A"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard for one agent to hand work to another, in which each agent describes itself in an Agent Card.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Communication between agents",
+      "formats": "HTML, SDKs on GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Specification version 1.0. The page says A2A is joining the Agentic AI Foundation. Latest blog post 1 October 2026."
+    },
+    {
+      "id": "agntcy",
+      "name": "AGNTCY",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://docs.agntcy.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "OASF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An agent directory service, the OASF schema for describing agents, identity, SLIM messaging, and observability and evaluation.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "schema",
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Discovery, description and messaging for agents",
+      "formats": "HTML, source on GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "llms-txt",
+      "name": "llms.txt",
+      "custodian": "llmstxt.org",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://llmstxt.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "llms.txt"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A proposal for a Markdown file at a site's root that tells a language model what the site holds and where its readable versions are.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Websites that want to be read by models",
+      "formats": "Markdown",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "A proposal by Jeremy Howard, not a standard. Published 3 September 2024; the page was modified on 28 November 2026. This register serves one."
+    },
+    {
+      "id": "agents-md",
+      "name": "AGENTS.md",
+      "custodian": "Agentic AI Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://agents.md/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "AGENTS.md"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open format for a file of instructions to coding agents, described as a README for agents. Plain Markdown with no required fields.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Software repositories",
+      "formats": "Markdown",
+      "licence": "See LF Projects terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page reports use in more than 60,000 open-source projects. Stewarded by the Agentic AI Foundation under the Linux Foundation."
+    },
+    {
+      "id": "utcp",
+      "name": "Universal Tool Calling Protocol (UTCP)",
+      "custodian": "UTCP contributors",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.utcp.io",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "UTCP",
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A standard for agents to discover tools and call them directly over the tools' own protocols, described in a JSON manual, with no wrapper server.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Tool discovery and calling",
+      "formats": "HTML, Python, TypeScript and Go on GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.1, last updated 30 November 2025. The API reference is under MPL-2.0."
+    },
+    {
+      "id": "openapi",
+      "name": "OpenAPI Specification",
+      "custodian": "OpenAPI Initiative",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The standard way to describe an HTTP API so that software, including an agent, can call it.",
+      "group": "sdo",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Descriptions of HTTP APIs",
+      "formats": "HTML; descriptions in JSON or YAML",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 3.2.1, dated 10 September 2026."
+    },
+    {
+      "id": "schema-org",
+      "name": "Schema.org vocabulary",
+      "custodian": "Schema.org",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://schema.org/docs/developers.html",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "JSON-LD",
+        "RDF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The shared vocabulary for describing things on web pages, downloadable in JSON-LD, Turtle, RDF/XML and CSV.",
+      "group": "projects",
+      "holds": [
+        "schema"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Types and properties for web content",
+      "formats": "JSON-LD, Turtle, N-Triples, RDF/XML, CSV",
+      "licence": "See Schema.org terms",
+      "terms": "free",
+      "status": null,
+      "note": "Version 30.1, dated 16 September 2026. standards.nexus lists the same source."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A free knowledge base of structured facts, reachable by SPARQL, REST and Action APIs, a change stream and full dumps.",
+      "group": "projects",
+      "holds": [
+        "knowledge-graph"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "General knowledge, maintained by volunteers",
+      "formats": "JSON, RDF, Turtle, N-Triples, JSON-LD",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Asks for a proper User-Agent header and respect for 429 responses. Its interfaces carry no stability guarantee."
+    },
+    {
+      "id": "data-commons",
+      "name": "Data Commons",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://docs.datacommons.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "MCP",
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A knowledge graph of public statistics from many sources, with a REST API, a Python client, CSV downloads and an MCP server.",
+      "group": "industry",
+      "holds": [
+        "knowledge-graph",
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Statistical observations from public sources worldwide",
+      "formats": "JSON, CSV, SDMX 3.0",
+      "licence": "See Google terms",
+      "terms": "free",
+      "status": null,
+      "note": "Page updated 16 November 2026. Its documentation points agents to an llms.txt."
+    },
+    {
+      "id": "aaif",
+      "name": "Agentic AI Foundation",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://aaif.io/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Linux Foundation's neutral home for open agent projects. Its page names Agent Router, an open-source AI gateway, and mentions MCP, goose and AGENTS.md.",
+      "group": "projects",
+      "holds": [
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Open-source agent projects",
+      "formats": "Web pages",
+      "licence": "See Linux Foundation policies",
+      "terms": "free",
+      "status": null,
+      "note": "Latest blog post 25 November 2026. The page read does not list members or say which projects it hosts."
+    },
+    {
+      "id": "agentic-commerce",
+      "name": "Agentic Commerce Protocol",
+      "custodian": "OpenAI and Stripe",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.agenticcommerce.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "MCP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard for purchases carried out between a buyer, the buyer's agent and a business.",
+      "group": "industry",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Checkout and payment by agents",
+      "formats": "HTML, specification on GitHub",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ucp",
+      "name": "Universal Commerce Protocol (UCP)",
+      "custodian": "UCP Authors",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://ucp.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "JSON-RPC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard of building blocks for commerce between platforms, agents and businesses.",
+      "group": "industry",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Commerce carried out by agents",
+      "formats": "HTML, JSON examples, GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "By the page's account, co-developed with Google, Shopify, Amazon, Microsoft, Stripe and others."
+    },
+    {
+      "id": "x402",
+      "name": "x402",
+      "custodian": "x402 Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.x402.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "HTTP 402"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A payment standard built on the HTTP 402 status code, so that a client, including an agent, can pay a server for a request, mainly in stablecoins on EVM chains and Solana.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Payments over HTTP",
+      "formats": "HTML, GitHub",
+      "licence": "See LF Projects terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page says it has processed millions of transactions and gives no figure."
+    },
+    {
+      "id": "w3c-agent-protocol",
+      "name": "W3C AI Agent Protocol community group",
+      "custodian": "W3C",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.w3.org/community/agentprotocol/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A community group drafting open protocols for agents to discover, identify and work with each other across the web.",
+      "group": "sdo",
+      "holds": [
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agent discovery and collaboration on the web",
+      "formats": "Web pages, GitHub",
+      "licence": "W3C Community Contributor License Agreement",
+      "terms": "free",
+      "status": null,
+      "note": "289 participants. The latest post on the page is dated 20 June 2025. A community group is not W3C standards-track work."
+    }
+  ]
+}

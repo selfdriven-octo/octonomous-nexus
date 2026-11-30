@@ -1,0 +1,305 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "description": "Sources that expose a machine API.",
+  "count": 9,
+  "sources": [
+    {
+      "id": "gleif-lei-api",
+      "name": "GLEIF API",
+      "custodian": "GLEIF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.gleif.org/en/lei-data/gleif-api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "ISO 17442"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Search and retrieve Legal Entity Identifier records, with issuer data, code lists and mappings to BIC and ISIN. A way to check which legal entity stands behind a counterparty.",
+      "group": "sdo",
+      "holds": [
+        "identifiers",
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Built on the GLEIF Golden Copy",
+      "cadence": "monthly-or-faster",
+      "covers": "Every legal entity with an LEI",
+      "formats": "JSON API",
+      "licence": "LEI Data Terms of Use, linked but not restated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "financial.nexus lists the same source."
+    },
+    {
+      "id": "mcp-registry",
+      "name": "MCP Registry",
+      "custodian": "Model Context Protocol project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "MCP",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A catalogue of MCP servers for clients to discover, with an API.",
+      "group": "projects",
+      "holds": [
+        "registry"
+      ],
+      "reader": "partial",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Publicly listed MCP servers",
+      "formats": "Web list, JSON API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "In preview since 8 September 2025, with an API freeze at v0.1 announced on 24 October 2025; the repository warns of breaking changes or data resets. The server list did not load for the reader. Publishing verifies namespace ownership by GitHub login or a DNS or HTTP challenge."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A free knowledge base of structured facts, reachable by SPARQL, REST and Action APIs, a change stream and full dumps.",
+      "group": "projects",
+      "holds": [
+        "knowledge-graph"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "General knowledge, maintained by volunteers",
+      "formats": "JSON, RDF, Turtle, N-Triples, JSON-LD",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Asks for a proper User-Agent header and respect for 429 responses. Its interfaces carry no stability guarantee."
+    },
+    {
+      "id": "data-commons",
+      "name": "Data Commons",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://docs.datacommons.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "MCP",
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A knowledge graph of public statistics from many sources, with a REST API, a Python client, CSV downloads and an MCP server.",
+      "group": "industry",
+      "holds": [
+        "knowledge-graph",
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Statistical observations from public sources worldwide",
+      "formats": "JSON, CSV, SDMX 3.0",
+      "licence": "See Google terms",
+      "terms": "free",
+      "status": null,
+      "note": "Page updated 16 November 2026. Its documentation points agents to an llms.txt."
+    },
+    {
+      "id": "hf-hub",
+      "name": "Hugging Face Hub API",
+      "custodian": "Hugging Face",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://huggingface.co/docs/hub/api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Open endpoints for the models, datasets and Spaces on the Hub, with an OpenAPI description and Python and JavaScript clients.",
+      "group": "industry",
+      "holds": [
+        "model-metadata"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Models and datasets hosted on the Hub",
+      "formats": "JSON API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Rate limits apply, and some endpoints need a paid plan."
+    },
+    {
+      "id": "artificial-analysis",
+      "name": "Artificial Analysis data API",
+      "custodian": "Artificial Analysis",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://artificialanalysis.ai/documentation",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Model benchmark data through a free API.",
+      "group": "industry",
+      "holds": [
+        "benchmark-results",
+        "model-metadata"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Commercial and open models",
+      "formats": "JSON API",
+      "licence": "Free with attribution; see terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "Needs an account and a key. A fuller commercial API is offered to partners."
+    },
+    {
+      "id": "osv",
+      "name": "OSV: open source vulnerabilities",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://osv.dev/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OSV",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A vulnerability database covering 41 package ecosystems, queried by package version or commit. A check on the software an agent is about to install or run.",
+      "group": "projects",
+      "holds": [
+        "vulnerabilities"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open-source packages in 41 ecosystems",
+      "formats": "JSON API in the OpenSSF OSV schema",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "nl-algorithm-register",
+      "name": "Dutch Algorithm Register",
+      "custodian": "Government of the Netherlands",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://algoritmes.overheid.nl/en",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "1,676 algorithms used by Dutch public bodies, searchable, with an API.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Algorithms used by Dutch government organisations",
+      "formats": "Web search, API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "sigstore-rekor",
+      "name": "Sigstore Rekor transparency log",
+      "custodian": "Sigstore",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://docs.sigstore.dev/logging/overview/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "Sigstore",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A public, tamper-resistant ledger of signed software supply-chain metadata, with an API and a command-line tool to add entries, check inclusion proofs and verify the log.",
+      "group": "projects",
+      "holds": [
+        "transparency-log"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Signatures and attestations recorded by maintainers and build systems",
+      "formats": "REST API, command-line tool",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The public instance has a 99.5% availability objective."
+    }
+  ]
+}

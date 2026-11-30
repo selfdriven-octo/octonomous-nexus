@@ -1,0 +1,540 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "domain": {
+    "id": "records",
+    "title": "Records & oversight",
+    "question": "What was decided, and who can check"
+  },
+  "count": 17,
+  "sources": [
+    {
+      "id": "uk-atrs",
+      "name": "UK algorithmic transparency records",
+      "custodian": "UK Government",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.gov.uk/algorithmic-transparency-records",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "Atom"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "157 records in which UK public bodies describe the algorithmic tools they use in decisions, each on its own page, with an Atom feed.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Algorithmic tools in the UK public sector",
+      "formats": "Web pages, Atom feed",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Latest record 19 November 2026. No bulk download is offered."
+    },
+    {
+      "id": "nl-algorithm-register",
+      "name": "Dutch Algorithm Register",
+      "custodian": "Government of the Netherlands",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://algoritmes.overheid.nl/en",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "1,676 algorithms used by Dutch public bodies, searchable, with an API.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Algorithms used by Dutch government organisations",
+      "formats": "Web search, API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-ai-use-cases",
+      "name": "US federal AI use case inventory, 2024",
+      "custodian": "Office of Management and Budget",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://github.com/ombegov/2024-Federal-AI-Use-Case-Inventory",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Consolidated inventories from 41 agencies: 2,133 use cases, 351 of them marked as rights- or safety-impacting.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "AI use cases reported by US federal agencies",
+      "formats": "CSV, XLS",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "As of 23 January 2025. The page read links no later inventory."
+    },
+    {
+      "id": "ca-ai-register",
+      "name": "Government of Canada AI Register",
+      "custodian": "Treasury Board of Canada Secretariat",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A register of AI systems in use across the Government of Canada, published on the open.canada.ca data portal.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI systems in Canada's federal government",
+      "formats": "Open data portal",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "This address is the Treasury Board page that links the register; the register's own address was not opened. Page modified 18 November 2026."
+    },
+    {
+      "id": "oecd-hiroshima",
+      "name": "Hiroshima AI Process reporting framework",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://transparency.oecd.ai/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Voluntary reports from organisations developing advanced AI, filed under the G7 Hiroshima AI Process.",
+      "group": "igo",
+      "holds": [
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Developers of advanced AI systems",
+      "formats": "Web reports",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read does not say how many organisations have reported."
+    },
+    {
+      "id": "fmti",
+      "name": "Foundation Model Transparency Index",
+      "custodian": "Stanford CRFM",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://crfm.stanford.edu/fmti/December-2025/index.html",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Scores 13 foundation model developers on 100 transparency indicators. The mean score is 41.",
+      "group": "research",
+      "holds": [
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "13 foundation model developers",
+      "formats": "Web pages, data on GitHub, PDF paper",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "December 2025 edition. Earlier editions: October 2023 and May 2024."
+    },
+    {
+      "id": "fli-safety-index",
+      "name": "FLI AI Safety Index",
+      "custodian": "Future of Life Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://futureoflife.org/ai-safety-index/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Grades of leading AI developers on their safety practices.",
+      "group": "civil",
+      "holds": [
+        "transparency-reports"
+      ],
+      "reader": "failed",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Leading AI developers",
+      "formats": "Web page, PDF",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address returned an error to the reader on the day. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "mit-agent-index",
+      "name": "AI Agent Index",
+      "custodian": "MIT",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://aiagentindex.mit.edu/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Documents the origins, design, capabilities and safety features of 30 prominent agents.",
+      "group": "research",
+      "holds": [
+        "system-register",
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "30 deployed agents",
+      "formats": "Web pages, paper",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "2025 edition. Its headline finding is that developers share far more about capabilities than about safety practices: 4 of 13 high-autonomy agents disclose agentic safety evaluations."
+    },
+    {
+      "id": "c2pa",
+      "name": "C2PA specification",
+      "custodian": "Coalition for Content Provenance and Authenticity",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://spec.c2pa.org/specifications/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "C2PA"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The technical specification for signed provenance attached to media: who made or changed a file, and with what.",
+      "group": "sdo",
+      "holds": [
+        "provenance-format"
+      ],
+      "reader": "partial",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Provenance of images, video, audio and documents",
+      "formats": "HTML",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address redirects to version 2.5, and the redirect page showed the reader nothing else. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "w3c-prov",
+      "name": "W3C PROV",
+      "custodian": "W3C",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.w3.org/TR/prov-overview/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "PROV"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A family of twelve documents defining a model for provenance and its serialisations, PROV-O, PROV-N and PROV-XML.",
+      "group": "sdo",
+      "holds": [
+        "provenance-format"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Provenance of data and things on the web",
+      "formats": "HTML",
+      "licence": "See W3C document use rules",
+      "terms": "free",
+      "status": null,
+      "note": "A Working Group Note dated 30 April 2013."
+    },
+    {
+      "id": "otel-genai",
+      "name": "OpenTelemetry GenAI semantic conventions",
+      "custodian": "OpenTelemetry",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "OpenTelemetry",
+        "MCP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Shared names for the telemetry of model calls, agent spans, tool use, events and metrics, with pages for MCP and for individual providers.",
+      "group": "projects",
+      "holds": [
+        "telemetry-format"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Traces, events and metrics from AI applications",
+      "formats": "HTML, GitHub",
+      "licence": "CC BY 4.0 for the documentation",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.45.0 on the page read, which is marked as moved: the conventions now live in a separate semantic-conventions-genai repository."
+    },
+    {
+      "id": "ietf-scitt",
+      "name": "IETF SCITT working group",
+      "custodian": "IETF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://datatracker.ietf.org/wg/scitt/about/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "SCITT",
+        "COSE"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Supply Chain Integrity, Transparency and Trust: building blocks for a transparent registry of signed statements and the proofs that come back from it.",
+      "group": "sdo",
+      "holds": [
+        "specification",
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Signed statements about artefacts, and who can check them",
+      "formats": "RFCs, Internet-Drafts, GitHub",
+      "licence": "See IETF Trust terms",
+      "terms": "free",
+      "status": null,
+      "note": "Active. RFC 9943, the architecture, and RFC 9942, the countersigning format, are published, and a REST API is marked done."
+    },
+    {
+      "id": "sigstore-rekor",
+      "name": "Sigstore Rekor transparency log",
+      "custodian": "Sigstore",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://docs.sigstore.dev/logging/overview/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "Sigstore",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A public, tamper-resistant ledger of signed software supply-chain metadata, with an API and a command-line tool to add entries, check inclusion proofs and verify the log.",
+      "group": "projects",
+      "holds": [
+        "transparency-log"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Signatures and attestations recorded by maintainers and build systems",
+      "formats": "REST API, command-line tool",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The public instance has a 99.5% availability objective."
+    },
+    {
+      "id": "slsa",
+      "name": "SLSA",
+      "custodian": "Open Source Security Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://slsa.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "SLSA"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A framework of controls that prevent tampering and improve the integrity of software as it is built and released.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "How software artefacts are produced",
+      "formats": "HTML, GitHub",
+      "licence": "Community Specification License 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.2 is listed first on the page read."
+    },
+    {
+      "id": "model-signing",
+      "name": "Sigstore model transparency",
+      "custodian": "Sigstore",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://github.com/sigstore/model-transparency",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Sigstore"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Tools to sign and verify machine learning models, so the model behind a decision can be checked against what its publisher released.",
+      "group": "projects",
+      "holds": [
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Machine learning model files",
+      "formats": "Python package; Sigstore bundles in JSON",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cyclonedx-mlbom",
+      "name": "CycloneDX ML-BOM",
+      "custodian": "OWASP Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://cyclonedx.org/capabilities/mlbom/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "CycloneDX",
+        "ECMA-424"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A bill of materials for AI systems: the models, datasets, configurations and provenance behind them.",
+      "group": "projects",
+      "holds": [
+        "provenance-format"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Components of AI and machine learning systems",
+      "formats": "HTML",
+      "licence": "© OWASP Foundation",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fda-ai-devices",
+      "name": "FDA list of AI-enabled medical devices",
+      "custodian": "US Food and Drug Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Medical devices authorised for the US market that use AI, with decision date, submission number, company and panel.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI-enabled medical devices marketed in the United States",
+      "formats": "Table, CSV, Excel, XML",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "Updated 4 September 2026. The page says that under EO 14434, Super Intelligence (SI) is replacing Artificial Intelligence (AI) in FDA content, and that FDA will explore tagging devices built on large language models."
+    }
+  ]
+}

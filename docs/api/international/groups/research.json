@@ -1,0 +1,433 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "research",
+    "name": "Universities and research institutes",
+    "includes": "Stanford, MIT, Princeton, George Washington University, MITRE, METR, Epoch AI and other research groups."
+  },
+  "count": 14,
+  "sources": [
+    {
+      "id": "metr-fsp",
+      "name": "Frontier AI safety policies index",
+      "custodian": "METR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://metr.org/fsp",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Links to the published frontier safety policies of 12 developers, often in several versions: Anthropic, OpenAI, Google DeepMind, Meta, Microsoft, Amazon, xAI, Nvidia, Magic, NAVER, G42 and Cohere.",
+      "group": "research",
+      "holds": [
+        "developer-rules"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "12 frontier AI developers",
+      "formats": "Links to PDFs and web pages",
+      "licence": "© METR, all rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "METR says that indexing a policy is not an endorsement of it."
+    },
+    {
+      "id": "epoch",
+      "name": "Epoch AI data",
+      "custodian": "Epoch AI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://epoch.ai/data",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Datasets on more than 3,700 AI models, benchmark results, compute, companies and data centres, with 16 data explorers.",
+      "group": "research",
+      "holds": [
+        "model-metadata",
+        "benchmark-results",
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Notable AI models and the resources behind them",
+      "formats": "CSV, XLSX, ZIP",
+      "licence": "Creative Commons Attribution",
+      "terms": "open",
+      "status": null,
+      "note": "Latest dataset update on the day: 30 November 2026."
+    },
+    {
+      "id": "ai-index",
+      "name": "Stanford AI Index",
+      "custodian": "Stanford HAI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://hai.stanford.edu/ai-index",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly report that tracks AI through data. The 2026 report is the latest.",
+      "group": "research",
+      "holds": [
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "AI research, performance, economy and policy worldwide",
+      "formats": "Web report",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read gives no licence and no link to the data."
+    },
+    {
+      "id": "helm",
+      "name": "HELM",
+      "custodian": "Stanford CRFM",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://crfm.stanford.edu/helm/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Holistic Evaluation of Language Models: a living benchmark that publishes its results and analysis on the web.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Language models across many scenarios and metrics",
+      "formats": "Web leaderboards",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read names no licence and no release date."
+    },
+    {
+      "id": "metr-horizons",
+      "name": "METR time horizons",
+      "custodian": "METR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://metr.org/time-horizons/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "For each model measured, the length of task, in human-expert time, at which an agent is predicted to succeed 50% or 80% of the time.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Frontier models on software, machine learning and cybersecurity tasks",
+      "formats": "Interactive chart, YAML data, analysis code",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": "stale",
+      "note": "The page says it is no longer actively updated: last updated 8 September 2026, newest model added 8 May 2026. Measurements above 16 hours are unreliable."
+    },
+    {
+      "id": "swe-bench",
+      "name": "SWE-bench",
+      "custodian": "SWE-bench team",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.swebench.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Leaderboards for agents fixing real software issues: Verified, Multimodal, Multilingual, Lite, Full and Bash Only.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Coding agents on issues from open-source repositories",
+      "formats": "Web leaderboards, datasets on Hugging Face",
+      "licence": "© SWE-bench team, all rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Latest update on the page read: May 2026."
+    },
+    {
+      "id": "arc-prize",
+      "name": "ARC Prize leaderboard",
+      "custodian": "ARC Prize Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://arcprize.org/leaderboard",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Scores on ARC-AGI-1, 2 and 3 for 127 models, set against cost per task.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "127 models on abstract reasoning tasks",
+      "formats": "Sortable table, CSV",
+      "licence": "© ARC Prize, Inc.",
+      "terms": "free",
+      "status": null,
+      "note": "ARC Prize 2026 has closed, with results due on 4 December 2026. Preview results are unofficial."
+    },
+    {
+      "id": "forecastbench",
+      "name": "ForecastBench",
+      "custodian": "Forecasting Research Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.forecastbench.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A benchmark of how accurately language models forecast real events, against human comparison groups, on questions with no known answer when asked.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Language models and human forecasters",
+      "formats": "Leaderboard, datasets",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The only source in this edition that scores stated forecasts against what then happened."
+    },
+    {
+      "id": "hal",
+      "name": "Holistic Agent Leaderboard (HAL)",
+      "custodian": "Princeton University",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://hal.cs.princeton.edu/",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An independent leaderboard for agents on nine benchmarks that reports cost beside accuracy, with full traces and an open-source harness.",
+      "group": "research",
+      "holds": [
+        "benchmark-results",
+        "evaluation-tools"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agents across nine benchmarks",
+      "formats": "Web leaderboards, encrypted traces, GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": "stale",
+      "note": "New-model updates are paused while the team works on reliability; the newest entries are from September 2025. Traces are published encrypted, with a script to decrypt them."
+    },
+    {
+      "id": "mit-risk-repo",
+      "name": "MIT AI Risk Repository",
+      "custodian": "MIT FutureTech",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://airisk.mit.edu/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "More than 1,700 AI risks drawn from 65 frameworks, with companion resources: an incident tracker, a governance mapping and 2,206 mitigations from 47 frameworks.",
+      "group": "research",
+      "holds": [
+        "risk-taxonomy"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Risks named in published AI risk frameworks",
+      "formats": "Web database",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "mitre-atlas",
+      "name": "MITRE ATLAS",
+      "custodian": "MITRE",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://atlas.mitre.org/",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A knowledge base of adversary tactics and techniques against AI systems, with case studies and mitigations.",
+      "group": "research",
+      "holds": [
+        "risk-taxonomy",
+        "vulnerabilities"
+      ],
+      "reader": "partial",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Attacks on AI-enabled systems",
+      "formats": "Web application",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The site is a script-only application and showed the reader only its title. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "gwu-dail",
+      "name": "Database of AI Litigation",
+      "custodian": "George Washington University",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://blogs.gwu.edu/law-eti/ai-litigation-database/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Ongoing and completed court cases about AI, followed from the complaint onward whether or not a decision is published.",
+      "group": "research",
+      "holds": [
+        "case-law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI-related litigation",
+      "formats": "Web search",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Run by the Ethical Tech Initiative. Advanced features need JavaScript."
+    },
+    {
+      "id": "fmti",
+      "name": "Foundation Model Transparency Index",
+      "custodian": "Stanford CRFM",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://crfm.stanford.edu/fmti/December-2025/index.html",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Scores 13 foundation model developers on 100 transparency indicators. The mean score is 41.",
+      "group": "research",
+      "holds": [
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "13 foundation model developers",
+      "formats": "Web pages, data on GitHub, PDF paper",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "December 2025 edition. Earlier editions: October 2023 and May 2024."
+    },
+    {
+      "id": "mit-agent-index",
+      "name": "AI Agent Index",
+      "custodian": "MIT",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://aiagentindex.mit.edu/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Documents the origins, design, capabilities and safety features of 30 prominent agents.",
+      "group": "research",
+      "holds": [
+        "system-register",
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "30 deployed agents",
+      "formats": "Web pages, paper",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "2025 edition. Its headline finding is that developers share far more about capabilities than about safety practices: 4 of 13 high-autonomy agents disclose agentic safety evaluations."
+    }
+  ]
+}

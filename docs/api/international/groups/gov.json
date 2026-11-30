@@ -1,0 +1,703 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "gov",
+    "name": "Governments and regulators",
+    "includes": "EU institutions, US federal and state agencies, and bodies in the UK, Canada, Australia, the Netherlands and Singapore."
+  },
+  "count": 23,
+  "sources": [
+    {
+      "id": "nist-agent-standards",
+      "name": "SI Agent Standards Initiative",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.nist.gov/caisi/ai-agent-standards-initiative",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "NIST's programme on standards for agents, created on 17 February 2026: a request for information on agent security, an NCCoE concept paper on agent identity and authorisation, and sector listening sessions.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agent security, identity and authorisation",
+      "formats": "Web pages, linked documents",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page is now headed SI Agent Standards Initiative and expands SI as Super Intelligence, although its address still says ai-agent. Page dated 9 November 2026."
+    },
+    {
+      "id": "eu-ai-act",
+      "name": "EU AI Act: Regulation (EU) 2024/1689",
+      "custodian": "European Union",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "ELI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The text of the Artificial Intelligence Act of 13 June 2024 at its permanent ELI address.",
+      "group": "gov",
+      "holds": [
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Prohibited practices, high-risk systems, transparency duties and general-purpose models",
+      "formats": "HTML, PDF",
+      "licence": "See the EUR-Lex legal notice",
+      "terms": "free",
+      "status": null,
+      "note": "Amended by the AI Omnibus, Regulation (EU) 2026/1744, in force since 27 July 2026: duties for Annex III high-risk systems now apply from 2 December 2027 and for Annex I products from 2 August 2028. The page read links no consolidated text."
+    },
+    {
+      "id": "eu-ai-act-timeline",
+      "name": "AI Act: framework and dates of application",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Commission's own summary of the AI Act and the dates on which each part applies, revised after the AI Omnibus.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The Act's risk tiers and timetable",
+      "formats": "HTML",
+      "licence": "See the Commission's copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": "Updated 27 November 2026. It gives 2 December 2026 for a new prohibition on nudification and CSAM-generating systems. It says providers and deployers will report serious incidents, and does not say the reports will be published."
+    },
+    {
+      "id": "eu-ai-act-service-desk",
+      "name": "AI Act Service Desk",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The official AI Act Explorer, a compliance checker, questions and answers, the timeline, and links to national resources and high-risk guidelines.",
+      "group": "gov",
+      "holds": [
+        "law",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The AI Act, article by article",
+      "formats": "Web pages",
+      "licence": "See the Commission's copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": "No dated item on the page read. News points to the Digital Strategy site."
+    },
+    {
+      "id": "eu-gpai-code",
+      "name": "General-Purpose AI Code of Practice",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Three chapters on transparency, copyright, and safety and security, with the Model Documentation Form and the list of signatories.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "developer-rules"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Providers of general-purpose AI models",
+      "formats": "PDF chapters, DOCX form",
+      "licence": "See the Commission's copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": "Published 10 July 2025; page updated 25 November 2026. 22 signatories are listed, among them Amazon, Anthropic, Google, IBM, Microsoft and OpenAI. xAI signed the safety and security chapter only."
+    },
+    {
+      "id": "gdpr",
+      "name": "GDPR: Regulation (EU) 2016/679",
+      "custodian": "European Union",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "ELI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The General Data Protection Regulation at its ELI address. Article 22 gives a person the right not to be subject to a decision based solely on automated processing that has legal or similarly significant effects.",
+      "group": "gov",
+      "holds": [
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Personal data, including solely automated decisions",
+      "formats": "HTML, PDF",
+      "licence": "See the EUR-Lex legal notice",
+      "terms": "free",
+      "status": null,
+      "note": "The page read showed the title and metadata, not the body text, and linked no consolidated version. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "nist-ai-rmf",
+      "name": "NIST AI Resource Center: AI RMF and Playbook",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://airc.nist.gov/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The AI Risk Management Framework, its Playbook, profiles including the generative AI profile, crosswalks, a glossary and technical reports.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Voluntary risk management for organisations that build or use AI",
+      "formats": "HTML, PDF",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page says AI RMF 1.0 is being revised and the Playbook will follow. Page updated 2 October 2026. The page read does not mention agents."
+    },
+    {
+      "id": "ico-ai",
+      "name": "ICO guidance on AI and data protection",
+      "custodian": "Information Commissioner's Office",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The UK regulator's guidance on AI and data protection, on explaining decisions made with AI, on subject access requests generated by AI, and a risk toolkit.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Organisations processing personal data with AI in the UK",
+      "formats": "HTML",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Page dated 11 November 2026. The hub does not list guidance on agentic AI."
+    },
+    {
+      "id": "ca-dadm",
+      "name": "Directive on Automated Decision-Making",
+      "custodian": "Treasury Board of Canada Secretariat",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32592",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Canada's rules for automated decision systems in the federal government: an impact assessment before use, and requirements that scale with the impact level.",
+      "group": "gov",
+      "holds": [
+        "law"
+      ],
+      "reader": "refused",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Federal institutions in Canada",
+      "formats": "HTML",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The policy site rejected the reader's request, so this address was not confirmed. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "ca-aia",
+      "name": "Algorithmic Impact Assessment",
+      "custodian": "Treasury Board of Canada Secretariat",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The mandatory questionnaire that rates the impact level of an automated decision system under the Directive. Completed assessments are published on the Open Government Portal as PDFs in both official languages.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "code",
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Automated decision systems in Canada's federal government",
+      "formats": "Web questionnaire, PDF results",
+      "licence": "Open licence, not named on the page read; the tool's code is MIT",
+      "terms": "open",
+      "status": null,
+      "note": "Page modified 15 September 2026. The tool's source is at github.com/canada-ca/aia-eia-js, where it is described as a prototype."
+    },
+    {
+      "id": "au-dta-policy",
+      "name": "Policy for the responsible use of AI in government",
+      "custodian": "Digital Transformation Agency",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.digital.gov.au/policy/ai/policy",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Requires Australian Government agencies to name accountable officials and to publish AI transparency statements.",
+      "group": "gov",
+      "holds": [
+        "law",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australian Government departments and agencies",
+      "formats": "HTML",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read shows version 1.1, effective 1 September 2024, and no central list of agency statements. The agency's AI policy index did not answer on the day, so check for a later version."
+    },
+    {
+      "id": "au-oaic-adm",
+      "name": "OAIC: automated decisions and privacy policies",
+      "custodian": "Office of the Australian Information Commissioner",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Resources on the duty, from 10 December 2026, to say in a privacy policy where a computer program makes or informs decisions that significantly affect a person's rights or interests.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Organisations and agencies bound by the Australian Privacy Principles",
+      "formats": "HTML, PDF fact sheets",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Guidance was released on 30 September 2026. The APP 1 guidelines page itself still showed its 2019 version to the reader."
+    },
+    {
+      "id": "sg-mgf-agentic",
+      "name": "Model AI Governance Framework for Agentic AI",
+      "custodian": "Infocomm Media Development Authority",
+      "jurisdiction": "sg",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.imda.gov.sg/assets/63438074-73f6-4dcc-a281-030f42642cf4.pdf",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Singapore's guide to deploying agents responsibly: assess and bound risks up front, keep humans meaningfully accountable, and add technical controls for planning, tools and protocols.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Organisations deploying agents, built in-house or bought",
+      "formats": "PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Launched 22 January 2026. Version 1.5 was published on 20 May 2026. Read through search results, not opened directly."
+    },
+    {
+      "id": "cppa-admt",
+      "name": "California rules on automated decisionmaking technology",
+      "custodian": "California Privacy Protection Agency",
+      "jurisdiction": "us-ca",
+      "located_in": "us",
+      "domain": "rules",
+      "url": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Regulations giving consumers rights to access and opt out of a business's use of automated decisionmaking technology, with risk assessments and yearly cybersecurity audits for some businesses.",
+      "group": "gov",
+      "holds": [
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Businesses covered by the California Consumer Privacy Act",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Approved by the Office of Administrative Law on 22 September 2025 and effective 1 January 2026. The page read does not say when the automated decision duties start to apply."
+    },
+    {
+      "id": "inspect",
+      "name": "Inspect and Inspect Evals",
+      "custodian": "UK AI Security Institute",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://inspect.aisi.org.uk/",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open-source framework for evaluating frontier models and agents, with more than 200 ready-made evaluations.",
+      "group": "gov",
+      "holds": [
+        "evaluation-tools",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Model and agent evaluations",
+      "formats": "Python package, GitHub",
+      "licence": "See the repository licence",
+      "terms": "free",
+      "status": null,
+      "note": "Built by the AI Security Institute and Meridian Labs."
+    },
+    {
+      "id": "nist-ai-100-2",
+      "name": "NIST AI 100-2: adversarial machine learning",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A taxonomy and terminology of attacks on machine learning systems and their mitigations.",
+      "group": "gov",
+      "holds": [
+        "risk-taxonomy"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Attacks on predictive and generative AI",
+      "formats": "PDF, HTML",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "2025 edition, published 24 March 2025. A related draft, SP 2400-102 E2026, is listed."
+    },
+    {
+      "id": "nhtsa-sgo",
+      "name": "NHTSA Standing General Order crash reports",
+      "custodian": "National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Crash reports that manufacturers and operators must file for vehicles with automated driving systems or Level 2 driver assistance, as CSV files with a data dictionary.",
+      "group": "gov",
+      "holds": [
+        "incidents"
+      ],
+      "reader": "read",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Reportable crashes in the United States",
+      "formats": "CSV, PDF definitions, dashboards",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "Data through 15 October 2026. Counts are not normalised by exposure, and reports can be incomplete, duplicated or redacted."
+    },
+    {
+      "id": "robodebt",
+      "name": "Royal Commission into the Robodebt Scheme",
+      "custodian": "Commonwealth of Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://robodebt.royalcommission.gov.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The final report of the inquiry into Australia's automated welfare debt-raising scheme, presented on 7 July 2023.",
+      "group": "gov",
+      "holds": [
+        "inquiry"
+      ],
+      "reader": "read",
+      "updates": "Closed record",
+      "cadence": "irregular",
+      "covers": "One automated decision scheme, examined in full",
+      "formats": "Online report, video",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The Commission has concluded and the report remains online. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "uk-atrs",
+      "name": "UK algorithmic transparency records",
+      "custodian": "UK Government",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.gov.uk/algorithmic-transparency-records",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "Atom"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "157 records in which UK public bodies describe the algorithmic tools they use in decisions, each on its own page, with an Atom feed.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Algorithmic tools in the UK public sector",
+      "formats": "Web pages, Atom feed",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Latest record 19 November 2026. No bulk download is offered."
+    },
+    {
+      "id": "nl-algorithm-register",
+      "name": "Dutch Algorithm Register",
+      "custodian": "Government of the Netherlands",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://algoritmes.overheid.nl/en",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "1,676 algorithms used by Dutch public bodies, searchable, with an API.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Algorithms used by Dutch government organisations",
+      "formats": "Web search, API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-ai-use-cases",
+      "name": "US federal AI use case inventory, 2024",
+      "custodian": "Office of Management and Budget",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://github.com/ombegov/2024-Federal-AI-Use-Case-Inventory",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Consolidated inventories from 41 agencies: 2,133 use cases, 351 of them marked as rights- or safety-impacting.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "AI use cases reported by US federal agencies",
+      "formats": "CSV, XLS",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "As of 23 January 2025. The page read links no later inventory."
+    },
+    {
+      "id": "ca-ai-register",
+      "name": "Government of Canada AI Register",
+      "custodian": "Treasury Board of Canada Secretariat",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A register of AI systems in use across the Government of Canada, published on the open.canada.ca data portal.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI systems in Canada's federal government",
+      "formats": "Open data portal",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "This address is the Treasury Board page that links the register; the register's own address was not opened. Page modified 18 November 2026."
+    },
+    {
+      "id": "fda-ai-devices",
+      "name": "FDA list of AI-enabled medical devices",
+      "custodian": "US Food and Drug Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Medical devices authorised for the US market that use AI, with decision date, submission number, company and panel.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI-enabled medical devices marketed in the United States",
+      "formats": "Table, CSV, Excel, XML",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "Updated 4 September 2026. The page says that under EO 14434, Super Intelligence (SI) is replacing Artificial Intelligence (AI) in FDA content, and that FDA will explore tagging devices built on large language models."
+    }
+  ]
+}

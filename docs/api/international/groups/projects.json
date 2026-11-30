@@ -1,0 +1,817 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "projects",
+    "name": "Open-source foundations and projects",
+    "includes": "Linux Foundation, CNCF, OpenSSF and OWASP projects, MLCommons, WebOfTrust, Wikimedia and independent open projects."
+  },
+  "count": 25,
+  "sources": [
+    {
+      "id": "keripy",
+      "name": "keripy: KERI core library",
+      "custodian": "WebOfTrust",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://github.com/WebOfTrust/keripy",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "KERI",
+        "ACDC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A Python implementation of the KERI core libraries, with tests and documentation. Installable from PyPI as keri.",
+      "group": "projects",
+      "holds": [
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "KERI key management, event logs and credential handling",
+      "formats": "Python source, Sphinx docs",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "4,876 commits on the day. The page shows no release version."
+    },
+    {
+      "id": "vlei-schemas",
+      "name": "vLEI credential schemas",
+      "custodian": "WebOfTrust",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://github.com/WebOfTrust/vLEI",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "ACDC",
+        "KERI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "JSON schemas and samples for the six vLEI credentials: qualified issuer, legal entity, official role and engagement-context role, with the two authorisations.",
+      "group": "projects",
+      "holds": [
+        "schema",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The vLEI credential set, with a schema server",
+      "formats": "JSON, Python",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "117 commits and no tagged release on the day."
+    },
+    {
+      "id": "spiffe",
+      "name": "SPIFFE",
+      "custodian": "SPIFFE authors",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "SPIFFE"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open framework for giving a software workload a cryptographic identity, with a list of the tools that implement it.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Workload identity documents and the tools around them",
+      "formats": "HTML, Markdown on GitHub",
+      "licence": "See the repository licence",
+      "terms": "free",
+      "status": null,
+      "note": "The page read names no licence and no version."
+    },
+    {
+      "id": "erc-8004",
+      "name": "ERC-8004: Trustless Agents",
+      "custodian": "Ethereum Improvement Proposals",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://eips.ethereum.org/EIPS/eip-8004",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "ERC-8004"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Proposes three on-chain registries for agents: identity, reputation and validation.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agent discovery and trust on Ethereum-compatible chains",
+      "formats": "HTML, Markdown, Solidity signatures",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Status Draft, created 13 August 2025."
+    },
+    {
+      "id": "opa",
+      "name": "Open Policy Agent and Rego",
+      "custodian": "Cloud Native Computing Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.openpolicyagent.org/docs",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [
+        "Rego"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A general-purpose policy engine and its declarative language, Rego. A way to write what a system may do as rules a machine can evaluate.",
+      "group": "projects",
+      "holds": [
+        "policy-language",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Authorisation and policy for software systems",
+      "formats": "Go source, binaries, Docker images",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "A CNCF graduated project."
+    },
+    {
+      "id": "mcp-spec",
+      "name": "Model Context Protocol specification",
+      "custodian": "Model Context Protocol project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://modelcontextprotocol.io/specification/latest",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "MCP",
+        "JSON-RPC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The protocol by which a model's host application reaches outside data and tools. Servers offer resources, prompts and tools over JSON-RPC 2.0.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "schema"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Hosts, clients and servers",
+      "formats": "Markdown, TypeScript schema on GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Schema version 2026-07-28, with stateless requests. The specification itself says tool descriptions should be treated as untrusted unless they come from a trusted server, and that it cannot enforce its own consent principles."
+    },
+    {
+      "id": "mcp-registry",
+      "name": "MCP Registry",
+      "custodian": "Model Context Protocol project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "MCP",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A catalogue of MCP servers for clients to discover, with an API.",
+      "group": "projects",
+      "holds": [
+        "registry"
+      ],
+      "reader": "partial",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Publicly listed MCP servers",
+      "formats": "Web list, JSON API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "In preview since 8 September 2025, with an API freeze at v0.1 announced on 24 October 2025; the repository warns of breaking changes or data resets. The server list did not load for the reader. Publishing verifies namespace ownership by GitHub login or a DNS or HTTP challenge."
+    },
+    {
+      "id": "a2a",
+      "name": "Agent2Agent (A2A) protocol",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://a2a-protocol.org/latest/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "A2A"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard for one agent to hand work to another, in which each agent describes itself in an Agent Card.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Communication between agents",
+      "formats": "HTML, SDKs on GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Specification version 1.0. The page says A2A is joining the Agentic AI Foundation. Latest blog post 1 October 2026."
+    },
+    {
+      "id": "agntcy",
+      "name": "AGNTCY",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://docs.agntcy.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "OASF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An agent directory service, the OASF schema for describing agents, identity, SLIM messaging, and observability and evaluation.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "schema",
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Discovery, description and messaging for agents",
+      "formats": "HTML, source on GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "llms-txt",
+      "name": "llms.txt",
+      "custodian": "llmstxt.org",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://llmstxt.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "llms.txt"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A proposal for a Markdown file at a site's root that tells a language model what the site holds and where its readable versions are.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Websites that want to be read by models",
+      "formats": "Markdown",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "A proposal by Jeremy Howard, not a standard. Published 3 September 2024; the page was modified on 28 November 2026. This register serves one."
+    },
+    {
+      "id": "agents-md",
+      "name": "AGENTS.md",
+      "custodian": "Agentic AI Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://agents.md/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "AGENTS.md"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open format for a file of instructions to coding agents, described as a README for agents. Plain Markdown with no required fields.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Software repositories",
+      "formats": "Markdown",
+      "licence": "See LF Projects terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page reports use in more than 60,000 open-source projects. Stewarded by the Agentic AI Foundation under the Linux Foundation."
+    },
+    {
+      "id": "utcp",
+      "name": "Universal Tool Calling Protocol (UTCP)",
+      "custodian": "UTCP contributors",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.utcp.io",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "UTCP",
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A standard for agents to discover tools and call them directly over the tools' own protocols, described in a JSON manual, with no wrapper server.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Tool discovery and calling",
+      "formats": "HTML, Python, TypeScript and Go on GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.1, last updated 30 November 2025. The API reference is under MPL-2.0."
+    },
+    {
+      "id": "schema-org",
+      "name": "Schema.org vocabulary",
+      "custodian": "Schema.org",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://schema.org/docs/developers.html",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "JSON-LD",
+        "RDF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The shared vocabulary for describing things on web pages, downloadable in JSON-LD, Turtle, RDF/XML and CSV.",
+      "group": "projects",
+      "holds": [
+        "schema"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Types and properties for web content",
+      "formats": "JSON-LD, Turtle, N-Triples, RDF/XML, CSV",
+      "licence": "See Schema.org terms",
+      "terms": "free",
+      "status": null,
+      "note": "Version 30.1, dated 16 September 2026. standards.nexus lists the same source."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A free knowledge base of structured facts, reachable by SPARQL, REST and Action APIs, a change stream and full dumps.",
+      "group": "projects",
+      "holds": [
+        "knowledge-graph"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "General knowledge, maintained by volunteers",
+      "formats": "JSON, RDF, Turtle, N-Triples, JSON-LD",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Asks for a proper User-Agent header and respect for 429 responses. Its interfaces carry no stability guarantee."
+    },
+    {
+      "id": "aaif",
+      "name": "Agentic AI Foundation",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://aaif.io/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Linux Foundation's neutral home for open agent projects. Its page names Agent Router, an open-source AI gateway, and mentions MCP, goose and AGENTS.md.",
+      "group": "projects",
+      "holds": [
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Open-source agent projects",
+      "formats": "Web pages",
+      "licence": "See Linux Foundation policies",
+      "terms": "free",
+      "status": null,
+      "note": "Latest blog post 25 November 2026. The page read does not list members or say which projects it hosts."
+    },
+    {
+      "id": "x402",
+      "name": "x402",
+      "custodian": "x402 Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.x402.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "HTTP 402"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A payment standard built on the HTTP 402 status code, so that a client, including an agent, can pay a server for a request, mainly in stablecoins on EVM chains and Solana.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Payments over HTTP",
+      "formats": "HTML, GitHub",
+      "licence": "See LF Projects terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page says it has processed millions of transactions and gives no figure."
+    },
+    {
+      "id": "ailuminate",
+      "name": "MLCommons AILuminate",
+      "custodian": "MLCommons",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://mlcommons.org/ailuminate/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Consensus-governed AI risk benchmarks: Safety, with 12 hazard categories, and Jailbreak, with 11.",
+      "group": "projects",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI systems tested for safety and jailbreak resistance",
+      "formats": "Results pages",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Safety 1.2.1 and Jailbreak 1.1. The released benchmarks do not cover agentic systems; agent benchmarks are in development. MLCommons does not certify systems."
+    },
+    {
+      "id": "ai-verify",
+      "name": "AI Verify Foundation",
+      "custodian": "AI Verify Foundation",
+      "jurisdiction": "sg",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://aiverifyfoundation.sg/",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open-source AI testing framework and toolkit, Project Moonshot, a global assurance sandbox and agentic testing guidelines.",
+      "group": "projects",
+      "holds": [
+        "evaluation-tools",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Testing of AI systems, including agents",
+      "formats": "Web pages, GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Page modified 25 November 2026."
+    },
+    {
+      "id": "owasp-genai",
+      "name": "OWASP GenAI Security Project",
+      "custodian": "OWASP Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://genai.owasp.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Top 10 for LLM Applications, the Top 10 for Agentic Applications 2026 and guidance on securing agentic applications.",
+      "group": "projects",
+      "holds": [
+        "risk-taxonomy",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Quarterly round-ups",
+      "cadence": "quarterly",
+      "covers": "Security risks of LLM and agentic applications",
+      "formats": "Web pages, downloads",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Latest releases: Top 10 for LLM Applications 2026 on 1 September 2026, and an exploit round-up for the third quarter on 8 October 2026."
+    },
+    {
+      "id": "osv",
+      "name": "OSV: open source vulnerabilities",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://osv.dev/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OSV",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A vulnerability database covering 41 package ecosystems, queried by package version or commit. A check on the software an agent is about to install or run.",
+      "group": "projects",
+      "holds": [
+        "vulnerabilities"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open-source packages in 41 ecosystems",
+      "formats": "JSON API in the OpenSSF OSV schema",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "otel-genai",
+      "name": "OpenTelemetry GenAI semantic conventions",
+      "custodian": "OpenTelemetry",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "OpenTelemetry",
+        "MCP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Shared names for the telemetry of model calls, agent spans, tool use, events and metrics, with pages for MCP and for individual providers.",
+      "group": "projects",
+      "holds": [
+        "telemetry-format"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Traces, events and metrics from AI applications",
+      "formats": "HTML, GitHub",
+      "licence": "CC BY 4.0 for the documentation",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.45.0 on the page read, which is marked as moved: the conventions now live in a separate semantic-conventions-genai repository."
+    },
+    {
+      "id": "sigstore-rekor",
+      "name": "Sigstore Rekor transparency log",
+      "custodian": "Sigstore",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://docs.sigstore.dev/logging/overview/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "Sigstore",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A public, tamper-resistant ledger of signed software supply-chain metadata, with an API and a command-line tool to add entries, check inclusion proofs and verify the log.",
+      "group": "projects",
+      "holds": [
+        "transparency-log"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Signatures and attestations recorded by maintainers and build systems",
+      "formats": "REST API, command-line tool",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The public instance has a 99.5% availability objective."
+    },
+    {
+      "id": "slsa",
+      "name": "SLSA",
+      "custodian": "Open Source Security Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://slsa.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "SLSA"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A framework of controls that prevent tampering and improve the integrity of software as it is built and released.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "How software artefacts are produced",
+      "formats": "HTML, GitHub",
+      "licence": "Community Specification License 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.2 is listed first on the page read."
+    },
+    {
+      "id": "model-signing",
+      "name": "Sigstore model transparency",
+      "custodian": "Sigstore",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://github.com/sigstore/model-transparency",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Sigstore"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Tools to sign and verify machine learning models, so the model behind a decision can be checked against what its publisher released.",
+      "group": "projects",
+      "holds": [
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Machine learning model files",
+      "formats": "Python package; Sigstore bundles in JSON",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cyclonedx-mlbom",
+      "name": "CycloneDX ML-BOM",
+      "custodian": "OWASP Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://cyclonedx.org/capabilities/mlbom/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "CycloneDX",
+        "ECMA-424"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A bill of materials for AI systems: the models, datasets, configurations and provenance behind them.",
+      "group": "projects",
+      "holds": [
+        "provenance-format"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Components of AI and machine learning systems",
+      "formats": "HTML",
+      "licence": "© OWASP Foundation",
+      "terms": "free",
+      "status": null,
+      "note": null
+    }
+  ]
+}

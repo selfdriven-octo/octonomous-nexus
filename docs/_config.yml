@@ -1,0 +1,16 @@
+title: "octonomous.nexus"
+description: "A Nexus for Intelligent Autonomous AI Decisions. A register of the open data that already exists for decisions made by autonomous AI: identity and delegation, rules, context and tools, evaluation, incidents and records."
+baseurl: ""
+url: "https://octonomous.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

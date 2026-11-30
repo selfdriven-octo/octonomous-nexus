@@ -1,0 +1,132 @@
+{
+  "name": "octonomous.nexus",
+  "tagline": "A Nexus for Intelligent Autonomous AI Decisions",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "description": "Read-only JSON index of open data sources for autonomous AI decisions. Static files; no key, no rate limit beyond GitHub Pages.",
+  "editions": [
+    {
+      "id": "international",
+      "name": "International",
+      "count": 111,
+      "page": "https://octonomous.nexus/international/",
+      "sources": "https://octonomous.nexus/api/international/sources.json",
+      "apis": "https://octonomous.nexus/api/international/apis.json",
+      "standards": "https://octonomous.nexus/api/international/standards.json",
+      "groups": [
+        {
+          "id": "igo",
+          "name": "Intergovernmental bodies",
+          "url": "https://octonomous.nexus/api/international/groups/igo.json"
+        },
+        {
+          "id": "gov",
+          "name": "Governments and regulators",
+          "url": "https://octonomous.nexus/api/international/groups/gov.json"
+        },
+        {
+          "id": "sdo",
+          "name": "Standards bodies and registries",
+          "url": "https://octonomous.nexus/api/international/groups/sdo.json"
+        },
+        {
+          "id": "projects",
+          "name": "Open-source foundations and projects",
+          "url": "https://octonomous.nexus/api/international/groups/projects.json"
+        },
+        {
+          "id": "industry",
+          "name": "AI developers and platforms",
+          "url": "https://octonomous.nexus/api/international/groups/industry.json"
+        },
+        {
+          "id": "research",
+          "name": "Universities and research institutes",
+          "url": "https://octonomous.nexus/api/international/groups/research.json"
+        },
+        {
+          "id": "civil",
+          "name": "Civil society and associations",
+          "url": "https://octonomous.nexus/api/international/groups/civil.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "identity",
+          "name": "Identity & delegation",
+          "question": "Who is deciding, and on whose authority",
+          "url": "https://octonomous.nexus/api/international/domains/identity.json"
+        },
+        {
+          "id": "rules",
+          "name": "Rules & policy",
+          "question": "What it is allowed to do",
+          "url": "https://octonomous.nexus/api/international/domains/rules.json"
+        },
+        {
+          "id": "context",
+          "name": "Context & tools",
+          "question": "What it can know and reach",
+          "url": "https://octonomous.nexus/api/international/domains/context.json"
+        },
+        {
+          "id": "evaluation",
+          "name": "Models & evaluation",
+          "question": "How far its judgement can be trusted",
+          "url": "https://octonomous.nexus/api/international/domains/evaluation.json"
+        },
+        {
+          "id": "incidents",
+          "name": "Incidents & risks",
+          "question": "What has gone wrong before",
+          "url": "https://octonomous.nexus/api/international/domains/incidents.json"
+        },
+        {
+          "id": "records",
+          "name": "Records & oversight",
+          "question": "What was decided, and who can check",
+          "url": "https://octonomous.nexus/api/international/domains/records.json"
+        }
+      ]
+    }
+  ],
+  "related": {
+    "framework": "https://octonomous.io/",
+    "a2n": "https://octonomous.io/a2n",
+    "a2n_served": false,
+    "subject_registers": [
+      "https://government.nexus/",
+      "https://housing.nexus/",
+      "https://standards.nexus/",
+      "https://legal.nexus/",
+      "https://financial.nexus/",
+      "https://healthcare.nexus/",
+      "https://engineering.nexus/"
+    ]
+  },
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "publisher responsible for the source",
+    "jurisdiction": "where the custodian's remit lies: a lower-case ISO 3166 code such as us, gb or us-ca, eu, or int for international bodies, open projects and companies publishing for the world",
+    "located_in": "the parent of a state-level jurisdiction (us for us-ca), otherwise null",
+    "domain": "one of the six domain ids",
+    "url": "publisher's own address",
+    "access": "API|Download|Repository|Search|Documents",
+    "standards": "standards and protocols the source defines, carries or is served by, e.g. KERI, MCP, REST, SPARQL; may be empty",
+    "key_required": "true if a key, account or membership is needed, false if not, null where the publisher does not say",
+    "checked": "ISO date the address last answered the reader, null if it refused or failed",
+    "description": "one or two sentence summary",
+    "group": "igo|gov|sdo|projects|industry|research|civil: the kind of publisher",
+    "holds": "kinds of material, from a fixed list: benchmark-results, case-law, code, credentials, developer-rules, drafts, evaluation-tools, guidance, identifiers, incidents, inquiry, knowledge-graph, law, model-metadata, policy-language, policy-tracker, provenance-format, registry, risk-taxonomy, schema, specification, standards-catalogue, statistics, system-cards, system-register, telemetry-format, transparency-log, transparency-reports, vulnerabilities",
+    "reader": "read|partial|refused|failed: how the address answered an automated reader on the day",
+    "updates": "how often the publisher updates it, in words",
+    "cadence": "monthly-or-faster|quarterly|twice-yearly|annual|irregular",
+    "covers": "what the source spans",
+    "formats": "file formats or interface",
+    "licence": "licence as the page read states it, or a pointer to the publisher's terms",
+    "terms": "open|free|restricted: open licence or public domain named on the page; free of charge with rights reserved or no licence named; view-only or paid",
+    "status": "null if current and usable, else stale|ended|not-open",
+    "note": "a caveat worth knowing, or null"
+  }
+}

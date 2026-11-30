@@ -1,0 +1,419 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "industry",
+    "name": "AI developers and platforms",
+    "includes": "Anthropic, OpenAI, Google, Amazon, Hugging Face and others, including the protocols they steward."
+  },
+  "count": 13,
+  "sources": [
+    {
+      "id": "ap2",
+      "name": "Agent Payments Protocol (AP2)",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://ap2-protocol.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "AP2",
+        "A2A",
+        "VC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open protocol for payments made by agents. A mandate is a signed, tamper-evident credential recording what the user intended or authorised.",
+      "group": "industry",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Authority to pay, carried as verifiable credentials",
+      "formats": "HTML, specification and SDK on GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 0.2. The page says standardisation continues in the FIDO Alliance's agentic authentication and payments working groups, after a donation to FIDO."
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar policy language",
+      "custodian": "Amazon Web Services",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://docs.cedarpolicy.com/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "Cedar"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A language for writing authorisation rules and getting an allow or deny decision from them.",
+      "group": "industry",
+      "holds": [
+        "policy-language"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Authorisation policy",
+      "formats": "HTML",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Language version 4.6 on the page read."
+    },
+    {
+      "id": "openai-model-spec",
+      "name": "OpenAI Model Spec",
+      "custodian": "OpenAI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://model-spec.openai.com/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "OpenAI's statement of how its models should behave, including whose instructions take precedence.",
+      "group": "industry",
+      "holds": [
+        "developer-rules"
+      ],
+      "reader": "partial",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "OpenAI models",
+      "formats": "HTML",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address redirects to a version dated 29 October 2026. The reader could not process that page, so the licence was not confirmed. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "anthropic-constitution",
+      "name": "Claude's constitution",
+      "custodian": "Anthropic",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.anthropic.com/constitution",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Anthropic's description of the values and behaviour it intends for Claude. It ranks four priorities: broadly safe, broadly ethical, compliant with Anthropic's guidelines and genuinely helpful, and covers hard constraints and human oversight.",
+      "group": "industry",
+      "holds": [
+        "developer-rules"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Claude models",
+      "formats": "HTML, PDF, ePub",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "No publication date on the page read."
+    },
+    {
+      "id": "data-commons",
+      "name": "Data Commons",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://docs.datacommons.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "MCP",
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A knowledge graph of public statistics from many sources, with a REST API, a Python client, CSV downloads and an MCP server.",
+      "group": "industry",
+      "holds": [
+        "knowledge-graph",
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Statistical observations from public sources worldwide",
+      "formats": "JSON, CSV, SDMX 3.0",
+      "licence": "See Google terms",
+      "terms": "free",
+      "status": null,
+      "note": "Page updated 16 November 2026. Its documentation points agents to an llms.txt."
+    },
+    {
+      "id": "agentic-commerce",
+      "name": "Agentic Commerce Protocol",
+      "custodian": "OpenAI and Stripe",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.agenticcommerce.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "MCP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard for purchases carried out between a buyer, the buyer's agent and a business.",
+      "group": "industry",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Checkout and payment by agents",
+      "formats": "HTML, specification on GitHub",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ucp",
+      "name": "Universal Commerce Protocol (UCP)",
+      "custodian": "UCP Authors",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://ucp.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "JSON-RPC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard of building blocks for commerce between platforms, agents and businesses.",
+      "group": "industry",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Commerce carried out by agents",
+      "formats": "HTML, JSON examples, GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "By the page's account, co-developed with Google, Shopify, Amazon, Microsoft, Stripe and others."
+    },
+    {
+      "id": "hf-hub",
+      "name": "Hugging Face Hub API",
+      "custodian": "Hugging Face",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://huggingface.co/docs/hub/api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Open endpoints for the models, datasets and Spaces on the Hub, with an OpenAPI description and Python and JavaScript clients.",
+      "group": "industry",
+      "holds": [
+        "model-metadata"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Models and datasets hosted on the Hub",
+      "formats": "JSON API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Rate limits apply, and some endpoints need a paid plan."
+    },
+    {
+      "id": "lmarena",
+      "name": "LMArena leaderboard",
+      "custodian": "LMArena",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://lmarena.ai/leaderboard",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rankings of models across text, web development, vision, image, video and search arenas.",
+      "group": "industry",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Within hours",
+      "cadence": "monthly-or-faster",
+      "covers": "Models submitted to the arenas",
+      "formats": "Web leaderboards",
+      "licence": "See terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "No dataset is linked from the page read."
+    },
+    {
+      "id": "artificial-analysis",
+      "name": "Artificial Analysis data API",
+      "custodian": "Artificial Analysis",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://artificialanalysis.ai/documentation",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Model benchmark data through a free API.",
+      "group": "industry",
+      "holds": [
+        "benchmark-results",
+        "model-metadata"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Commercial and open models",
+      "formats": "JSON API",
+      "licence": "Free with attribution; see terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "Needs an account and a key. A fuller commercial API is offered to partners."
+    },
+    {
+      "id": "anthropic-transparency",
+      "name": "Anthropic Transparency Hub",
+      "custodian": "Anthropic",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.anthropic.com/transparency",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Model reports with safety summaries for Claude models, links to full system cards, and Anthropic's voluntary commitments.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Claude models",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Updated 2 October 2026."
+    },
+    {
+      "id": "openai-evals-hub",
+      "name": "OpenAI safety evaluations hub",
+      "custodian": "OpenAI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://openai.com/safety/evaluations-hub/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "OpenAI's published safety evaluation results for its models.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "failed",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "OpenAI models",
+      "formats": "Web page",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address returned an error to the reader on the day. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "gdm-model-cards",
+      "name": "Google DeepMind model cards",
+      "custodian": "Google DeepMind",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://deepmind.google/models/model-cards/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Model cards for Gemini, the generative media models, Gemini Robotics and the Gemma open models.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Google's published models",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Latest card updated 18 November 2026. Moved from modelcards.withgoogle.com."
+    }
+  ]
+}

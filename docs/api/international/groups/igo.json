@@ -1,0 +1,249 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "group": {
+    "id": "igo",
+    "name": "Intergovernmental bodies",
+    "includes": "The OECD, UNESCO, the Council of Europe and the International AI Safety Report."
+  },
+  "count": 8,
+  "sources": [
+    {
+      "id": "oecd-policy",
+      "name": "OECD.AI policy database",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://oecd.ai/en/dashboards/overview/policy",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "National AI policies and strategies: more than 1,000 initiatives from 69 countries, territories and the EU, browsable by country, instrument and target group.",
+      "group": "igo",
+      "holds": [
+        "policy-tracker"
+      ],
+      "reader": "read",
+      "updates": "Described as a live repository",
+      "cadence": "monthly-or-faster",
+      "covers": "69 countries, territories and the EU",
+      "formats": "Web dashboards",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "No download or API is named on the page read."
+    },
+    {
+      "id": "oecd-ai-principles",
+      "name": "OECD AI Principles (OECD/LEGAL/0449)",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The OECD Recommendation on Artificial Intelligence, adopted in 2019 and revised in 2024.",
+      "group": "igo",
+      "holds": [
+        "law"
+      ],
+      "reader": "partial",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Principles for trustworthy AI, for adhering governments",
+      "formats": "Web application",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The legal instruments site needs JavaScript and showed the reader no text. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "coe-ai-convention",
+      "name": "Council of Europe Framework Convention on AI",
+      "custodian": "Council of Europe",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Council of Europe's treaty on AI and human rights, democracy and the rule of law: its principles, state obligations, scope and monitoring.",
+      "group": "igo",
+      "holds": [
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "States that sign and ratify it",
+      "formats": "HTML",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read gives no signature or ratification counts, and the Treaty Office status page returned an error. National defence is outside its scope."
+    },
+    {
+      "id": "unesco-ethics",
+      "name": "UNESCO Global AI Ethics and Governance Observatory",
+      "custodian": "UNESCO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.unesco.org/ethics-ai/en",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Country profiles, the Recommendation on the Ethics of AI adopted by 193 countries, and a meta-analysis of 55 national readiness assessments.",
+      "group": "igo",
+      "holds": [
+        "policy-tracker",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "UNESCO member states",
+      "formats": "Web pages, reports",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Page dated 26 November 2026."
+    },
+    {
+      "id": "oecd-catalogue",
+      "name": "OECD catalogue of tools and metrics for trustworthy AI",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://oecd.ai/en/catalogue/overview",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A browsable catalogue of tools and metrics for building and checking trustworthy AI systems.",
+      "group": "igo",
+      "holds": [
+        "evaluation-tools"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Tools and metrics submitted from many countries",
+      "formats": "Web catalogue",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The OECD says listed tools are not vetted or endorsed."
+    },
+    {
+      "id": "oecd-aim",
+      "name": "OECD AI Incidents and Hazards Monitor",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://oecd.ai/en/incidents",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "About 19,470 incidents and hazards gathered automatically from news coverage, searchable by date, place, industry and harm, with results to download.",
+      "group": "igo",
+      "holds": [
+        "incidents"
+      ],
+      "reader": "read",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "AI incidents and hazards reported in the news worldwide",
+      "formats": "Web search, downloadable results",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Marked beta. The classifications are generated by AI, and each entry may cite several articles."
+    },
+    {
+      "id": "ai-safety-report",
+      "name": "International AI Safety Report",
+      "custodian": "UK Department for Science, Innovation and Technology",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://internationalaisafetyreport.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A review of the science on the capabilities and risks of general-purpose AI, led by Yoshua Bengio and backed by more than 30 countries and international organisations.",
+      "group": "igo",
+      "holds": [
+        "risk-taxonomy"
+      ],
+      "reader": "read",
+      "updates": "Annual, with key updates",
+      "cadence": "annual",
+      "covers": "General-purpose AI systems",
+      "formats": "HTML, PDF, in the six official UN languages",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "2026 edition published 3 February 2026."
+    },
+    {
+      "id": "oecd-hiroshima",
+      "name": "Hiroshima AI Process reporting framework",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://transparency.oecd.ai/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Voluntary reports from organisations developing advanced AI, filed under the G7 Hiroshima AI Process.",
+      "group": "igo",
+      "holds": [
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Developers of advanced AI systems",
+      "formats": "Web reports",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read does not say how many organisations have reported."
+    }
+  ]
+}

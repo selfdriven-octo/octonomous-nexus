@@ -1,0 +1,123 @@
+{
+  "schema_version": "1.0",
+  "name": "octonomous.nexus",
+  "description": "A Nexus for Intelligent Autonomous AI Decisions. A read-only register of open data sources for decisions made by autonomous AI, starting with the International edition (111 sources on identity, rules, context, evaluation, incidents and records).",
+  "url": "https://octonomous.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "octonomous.nexus",
+    "url": "https://octonomous.nexus/",
+    "companion_of": "https://dsociety.io/",
+    "framework": "https://octonomous.io/"
+  },
+  "documentation_url": "https://octonomous.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for octonomous.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "a2n": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://octonomous.nexus/api/index.json",
+      "description": "Entry point listing editions and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://octonomous.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://octonomous.nexus/api/international/sources.json",
+      "examples": [
+        "What open data exists to support a decision made by an autonomous agent?"
+      ]
+    },
+    {
+      "id": "by-group",
+      "name": "Sources by kind of publisher",
+      "description": "Sources from one kind of publisher. sdo is standards bodies and registries; industry is AI developers and platforms.",
+      "endpoint": "https://octonomous.nexus/api/international/groups/{group}.json",
+      "parameters": {
+        "group": [
+          "igo",
+          "gov",
+          "sdo",
+          "projects",
+          "industry",
+          "research",
+          "civil"
+        ]
+      },
+      "examples": [
+        "What do governments publish about automated decision systems they use?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six domains.",
+      "endpoint": "https://octonomous.nexus/api/international/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "identity",
+          "rules",
+          "context",
+          "evaluation",
+          "incidents",
+          "records"
+        ]
+      },
+      "examples": [
+        "Where are AI incidents recorded?",
+        "Which specifications cover agent identity and delegation?"
+      ]
+    },
+    {
+      "id": "by-standard",
+      "name": "Sources by standard",
+      "description": "An index from a standard or protocol to the ids of the sources that define, carry or use it.",
+      "endpoint": "https://octonomous.nexus/api/international/standards.json",
+      "examples": [
+        "Which sources carry the Model Context Protocol?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with interface standards and key requirements.",
+      "endpoint": "https://octonomous.nexus/api/international/apis.json",
+      "examples": [
+        "Which of these sources can I query by API?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not octonomous.nexus, when presenting material.",
+    "authority": "Nothing in this register permits an action. Authority to act comes from a principal's delegation and the law that applies.",
+    "freshness": "Each record carries a checked date, a reader value and a status. Treat checked = null as unconfirmed, and status = stale or ended as a lapsed source.",
+    "licences": "Licences are set per source by each publisher. The licence field is a reading of the publisher's page; check the source before reuse. Only terms = open signals that reuse is allowed.",
+    "access": "reader = refused means the site turned an automated reader away. Follow each publisher's terms, robots rules and rate limits.",
+    "scope": "octonomous.nexus is independent and not affiliated with any publisher listed. It points to material; it holds none, certifies nothing and gives no legal or safety assurance."
+  },
+  "updated": "2026-11-30"
+}

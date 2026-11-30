@@ -1,0 +1,3520 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "home": "https://octonomous.nexus/international/",
+  "agents": "https://octonomous.nexus/agents/",
+  "domains": [
+    {
+      "id": "identity",
+      "title": "Identity & delegation"
+    },
+    {
+      "id": "rules",
+      "title": "Rules & policy"
+    },
+    {
+      "id": "context",
+      "title": "Context & tools"
+    },
+    {
+      "id": "evaluation",
+      "title": "Models & evaluation"
+    },
+    {
+      "id": "incidents",
+      "title": "Incidents & risks"
+    },
+    {
+      "id": "records",
+      "title": "Records & oversight"
+    }
+  ],
+  "groups": [
+    {
+      "id": "igo",
+      "name": "Intergovernmental bodies"
+    },
+    {
+      "id": "gov",
+      "name": "Governments and regulators"
+    },
+    {
+      "id": "sdo",
+      "name": "Standards bodies and registries"
+    },
+    {
+      "id": "projects",
+      "name": "Open-source foundations and projects"
+    },
+    {
+      "id": "industry",
+      "name": "AI developers and platforms"
+    },
+    {
+      "id": "research",
+      "name": "Universities and research institutes"
+    },
+    {
+      "id": "civil",
+      "name": "Civil society and associations"
+    }
+  ],
+  "jurisdictions": [
+    {
+      "code": "int",
+      "name": "International"
+    },
+    {
+      "code": "eu",
+      "name": "European Union"
+    },
+    {
+      "code": "us",
+      "name": "United States"
+    },
+    {
+      "code": "us-ca",
+      "name": "California"
+    },
+    {
+      "code": "gb",
+      "name": "United Kingdom"
+    },
+    {
+      "code": "ca",
+      "name": "Canada"
+    },
+    {
+      "code": "au",
+      "name": "Australia"
+    },
+    {
+      "code": "nl",
+      "name": "Netherlands"
+    },
+    {
+      "code": "sg",
+      "name": "Singapore"
+    }
+  ],
+  "sources": [
+    {
+      "id": "keri-spec",
+      "name": "KERI specification",
+      "custodian": "Trust over IP Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://trustoverip.github.io/tswg-keri-specification/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "KERI",
+        "CESR"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Key Event Receipt Infrastructure protocol: identifiers that an agent controls with its own keys, and a signed log of every key change that anyone can verify.",
+      "group": "sdo",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Draft, revised in the open",
+      "cadence": "irregular",
+      "covers": "Self-certifying identifiers, key event logs, witnesses and delegation",
+      "formats": "HTML, source on GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Version 0.9 draft. The approval date on the page is an unfilled placeholder."
+    },
+    {
+      "id": "acdc-spec",
+      "name": "ACDC specification",
+      "custodian": "Trust over IP Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://trustoverip.github.io/tswg-acdc-specification/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "ACDC",
+        "KERI",
+        "IPEX"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Authentic Chained Data Containers: verifiable credentials that chain to one another, the form in which authority can be delegated from a person or organisation to an agent.",
+      "group": "sdo",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Draft, revised in the open",
+      "cadence": "irregular",
+      "covers": "Chained credentials, schemas, graduated disclosure and the IPEX exchange",
+      "formats": "HTML, JSON examples, source on GitHub",
+      "licence": "OWF CLA 1.0 for the text, Apache-2.0 for code",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.0 draft. The page describes it as a proof format compliant with the W3C Verifiable Credentials 2.0 model."
+    },
+    {
+      "id": "keripy",
+      "name": "keripy: KERI core library",
+      "custodian": "WebOfTrust",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://github.com/WebOfTrust/keripy",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "KERI",
+        "ACDC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A Python implementation of the KERI core libraries, with tests and documentation. Installable from PyPI as keri.",
+      "group": "projects",
+      "holds": [
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "KERI key management, event logs and credential handling",
+      "formats": "Python source, Sphinx docs",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "4,876 commits on the day. The page shows no release version."
+    },
+    {
+      "id": "gleif-vlei",
+      "name": "Verifiable LEI (vLEI)",
+      "custodian": "GLEIF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.gleif.org/en/organizational-identity/introducing-the-verifiable-lei-vlei",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "KERI",
+        "ACDC",
+        "ISO 17442"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The verifiable LEI: a signed credential that ties an organisation, and the people and roles acting for it, to its Legal Entity Identifier. It is built on KERI and ACDC.",
+      "group": "sdo",
+      "holds": [
+        "credentials",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Organisations, their representatives and their roles",
+      "formats": "HTML, PDF",
+      "licence": "See GLEIF terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page does not mention AI agents. The governance documents it links are dated 2023 and 2024. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "vlei-schemas",
+      "name": "vLEI credential schemas",
+      "custodian": "WebOfTrust",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://github.com/WebOfTrust/vLEI",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "ACDC",
+        "KERI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "JSON schemas and samples for the six vLEI credentials: qualified issuer, legal entity, official role and engagement-context role, with the two authorisations.",
+      "group": "projects",
+      "holds": [
+        "schema",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The vLEI credential set, with a schema server",
+      "formats": "JSON, Python",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "117 commits and no tagged release on the day."
+    },
+    {
+      "id": "gleif-lei-api",
+      "name": "GLEIF API",
+      "custodian": "GLEIF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.gleif.org/en/lei-data/gleif-api",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "REST",
+        "ISO 17442"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Search and retrieve Legal Entity Identifier records, with issuer data, code lists and mappings to BIC and ISIN. A way to check which legal entity stands behind a counterparty.",
+      "group": "sdo",
+      "holds": [
+        "identifiers",
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Built on the GLEIF Golden Copy",
+      "cadence": "monthly-or-faster",
+      "covers": "Every legal entity with an LEI",
+      "formats": "JSON API",
+      "licence": "LEI Data Terms of Use, linked but not restated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "financial.nexus lists the same source."
+    },
+    {
+      "id": "w3c-did",
+      "name": "Decentralized Identifiers (DIDs) v1.1",
+      "custodian": "W3C",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.w3.org/TR/did-1.1/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "DID"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The W3C data model for identifiers that their subject controls and that resolve to keys and service endpoints.",
+      "group": "sdo",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "DID syntax, documents and resolution",
+      "formats": "HTML, source and test suite on GitHub",
+      "licence": "W3C permissive document licence",
+      "terms": "open",
+      "status": null,
+      "note": "A Candidate Recommendation Snapshot dated 5 March 2026. The page warns that open issues may still change it."
+    },
+    {
+      "id": "w3c-vc",
+      "name": "Verifiable Credentials Data Model v2.0",
+      "custodian": "W3C",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.w3.org/TR/vc-data-model-2.0/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "VC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The W3C model for a credential that an issuer signs, a holder presents and a verifier checks.",
+      "group": "sdo",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Credentials, presentations and securing mechanisms",
+      "formats": "HTML, examples in JSON-LD, JWT and COSE",
+      "licence": "W3C permissive document licence",
+      "terms": "open",
+      "status": null,
+      "note": "A W3C Recommendation dated 15 May 2025."
+    },
+    {
+      "id": "w3c-did-methods",
+      "name": "DID methods registry",
+      "custodian": "W3C",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.w3.org/TR/did-extensions-methods/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "DID"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A W3C Group Note listing the known DID method specifications, roughly 250 of them, including did:keri and did:webs.",
+      "group": "sdo",
+      "holds": [
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Known DID methods",
+      "formats": "HTML",
+      "licence": "W3C permissive document licence",
+      "terms": "open",
+      "status": null,
+      "note": "Dated 17 November 2026. The count is an estimate from the page, and some entries link to malformed addresses."
+    },
+    {
+      "id": "ietf-webbotauth",
+      "name": "IETF Web Bot Auth working group",
+      "custodian": "IETF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://datatracker.ietf.org/wg/webbotauth/about/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Chartered to standardise how automated clients prove to a website who they are, and how they say who operates them.",
+      "group": "sdo",
+      "holds": [
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Authentication of bots and agents to websites",
+      "formats": "Internet-Drafts, mailing list archive",
+      "licence": "See IETF Trust terms",
+      "terms": "free",
+      "status": null,
+      "note": "Active. The charter set two standards-track documents for the IESG by 30 April 2026 and an operational document by 31 August 2026. Check the datatracker for where they stand."
+    },
+    {
+      "id": "ietf-wimse",
+      "name": "IETF WIMSE working group",
+      "custodian": "IETF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://datatracker.ietf.org/wg/wimse/about/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Workload Identity in Multi System Environments: fine-grained, least-privilege access control for software workloads across platforms.",
+      "group": "sdo",
+      "holds": [
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Identity and authorisation for workloads",
+      "formats": "Internet-Drafts, GitHub",
+      "licence": "See IETF Trust terms",
+      "terms": "free",
+      "status": null,
+      "note": "Active, with milestones running to 31 July 2026. The charter does not mention AI agents."
+    },
+    {
+      "id": "spiffe",
+      "name": "SPIFFE",
+      "custodian": "SPIFFE authors",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://spiffe.io/docs/latest/spiffe-about/overview/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "SPIFFE"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open framework for giving a software workload a cryptographic identity, with a list of the tools that implement it.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Workload identity documents and the tools around them",
+      "formats": "HTML, Markdown on GitHub",
+      "licence": "See the repository licence",
+      "terms": "free",
+      "status": null,
+      "note": "The page read names no licence and no version."
+    },
+    {
+      "id": "ap2",
+      "name": "Agent Payments Protocol (AP2)",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://ap2-protocol.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "AP2",
+        "A2A",
+        "VC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open protocol for payments made by agents. A mandate is a signed, tamper-evident credential recording what the user intended or authorised.",
+      "group": "industry",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Authority to pay, carried as verifiable credentials",
+      "formats": "HTML, specification and SDK on GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 0.2. The page says standardisation continues in the FIDO Alliance's agentic authentication and payments working groups, after a donation to FIDO."
+    },
+    {
+      "id": "erc-8004",
+      "name": "ERC-8004: Trustless Agents",
+      "custodian": "Ethereum Improvement Proposals",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://eips.ethereum.org/EIPS/eip-8004",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "ERC-8004"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Proposes three on-chain registries for agents: identity, reputation and validation.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agent discovery and trust on Ethereum-compatible chains",
+      "formats": "HTML, Markdown, Solidity signatures",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Status Draft, created 13 August 2025."
+    },
+    {
+      "id": "openid-aiim",
+      "name": "OpenID AI Identity Management community group",
+      "custodian": "OpenID Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://openid.net/cg/artificial-intelligence-identity-management-community-group/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A community group assessing AI use cases and architectures for identity. Its outputs are kept in a public GitHub repository.",
+      "group": "sdo",
+      "holds": [
+        "drafts",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Identity and access management for AI systems",
+      "formats": "Web pages, GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Press items of October 2025 cover a foundation whitepaper on identity management for AI; the page does not give its title. Joining the mailing list needs a signed participation agreement."
+    },
+    {
+      "id": "openid4vc",
+      "name": "OpenID for Verifiable Credentials",
+      "custodian": "OpenID Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://openid.net/sg/openid4vc/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "OpenID4VC",
+        "OAuth"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Specifications for issuing and presenting verifiable credentials over OAuth: OpenID4VCI, OpenID4VP and SIOPv2.",
+      "group": "sdo",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Credential issuance and presentation",
+      "formats": "HTML, PDF whitepaper",
+      "licence": "OpenID Foundation, all rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "The page read, last modified 18 February 2025, still lists all three as drafts. Check the foundation's specifications page for final versions."
+    },
+    {
+      "id": "nist-agent-standards",
+      "name": "SI Agent Standards Initiative",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://www.nist.gov/caisi/ai-agent-standards-initiative",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "NIST's programme on standards for agents, created on 17 February 2026: a request for information on agent security, an NCCoE concept paper on agent identity and authorisation, and sector listening sessions.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agent security, identity and authorisation",
+      "formats": "Web pages, linked documents",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page is now headed SI Agent Standards Initiative and expands SI as Super Intelligence, although its address still says ai-agent. Page dated 9 November 2026."
+    },
+    {
+      "id": "dif-trusted-agents",
+      "name": "DIF Trusted AI Agents working group",
+      "custodian": "Decentralized Identity Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "identity",
+      "url": "https://identity.foundation/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Decentralized Identity Foundation lists a Trusted AI Agents working group beside its groups on DIDComm, DID methods and credentials.",
+      "group": "sdo",
+      "holds": [
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Decentralised identity for agents",
+      "formats": "Web pages, GitHub",
+      "licence": "Apache 2 for code, CC BY 4.0 for content",
+      "terms": "open",
+      "status": null,
+      "note": "The home page names the group but not what it has published."
+    },
+    {
+      "id": "eu-ai-act",
+      "name": "EU AI Act: Regulation (EU) 2024/1689",
+      "custodian": "European Union",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "ELI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The text of the Artificial Intelligence Act of 13 June 2024 at its permanent ELI address.",
+      "group": "gov",
+      "holds": [
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Prohibited practices, high-risk systems, transparency duties and general-purpose models",
+      "formats": "HTML, PDF",
+      "licence": "See the EUR-Lex legal notice",
+      "terms": "free",
+      "status": null,
+      "note": "Amended by the AI Omnibus, Regulation (EU) 2026/1744, in force since 27 July 2026: duties for Annex III high-risk systems now apply from 2 December 2027 and for Annex I products from 2 August 2028. The page read links no consolidated text."
+    },
+    {
+      "id": "eu-ai-act-timeline",
+      "name": "AI Act: framework and dates of application",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Commission's own summary of the AI Act and the dates on which each part applies, revised after the AI Omnibus.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The Act's risk tiers and timetable",
+      "formats": "HTML",
+      "licence": "See the Commission's copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": "Updated 27 November 2026. It gives 2 December 2026 for a new prohibition on nudification and CSAM-generating systems. It says providers and deployers will report serious incidents, and does not say the reports will be published."
+    },
+    {
+      "id": "eu-ai-act-service-desk",
+      "name": "AI Act Service Desk",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://ai-act-service-desk.ec.europa.eu/en",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The official AI Act Explorer, a compliance checker, questions and answers, the timeline, and links to national resources and high-risk guidelines.",
+      "group": "gov",
+      "holds": [
+        "law",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "The AI Act, article by article",
+      "formats": "Web pages",
+      "licence": "See the Commission's copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": "No dated item on the page read. News points to the Digital Strategy site."
+    },
+    {
+      "id": "eu-gpai-code",
+      "name": "General-Purpose AI Code of Practice",
+      "custodian": "European Commission",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/contents-code-gpai",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Three chapters on transparency, copyright, and safety and security, with the Model Documentation Form and the list of signatories.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "developer-rules"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Providers of general-purpose AI models",
+      "formats": "PDF chapters, DOCX form",
+      "licence": "See the Commission's copyright notice",
+      "terms": "free",
+      "status": null,
+      "note": "Published 10 July 2025; page updated 25 November 2026. 22 signatories are listed, among them Amazon, Anthropic, Google, IBM, Microsoft and OpenAI. xAI signed the safety and security chapter only."
+    },
+    {
+      "id": "fli-ai-act",
+      "name": "EU AI Act explorer (artificialintelligenceact.eu)",
+      "custodian": "Future of Life Institute",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://artificialintelligenceact.eu/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An unofficial explorer of the Act with summaries, analyses, a compliance checker and a fortnightly newsletter.",
+      "group": "civil",
+      "holds": [
+        "law",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Fortnightly newsletter",
+      "cadence": "monthly-or-faster",
+      "covers": "The AI Act and its implementation",
+      "formats": "Web pages, newsletter",
+      "licence": "© Future of Life Institute",
+      "terms": "free",
+      "status": null,
+      "note": "Latest article on the page read: 13 November 2026."
+    },
+    {
+      "id": "gdpr",
+      "name": "GDPR: Regulation (EU) 2016/679",
+      "custodian": "European Union",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://eur-lex.europa.eu/eli/reg/2016/679/oj",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "ELI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The General Data Protection Regulation at its ELI address. Article 22 gives a person the right not to be subject to a decision based solely on automated processing that has legal or similarly significant effects.",
+      "group": "gov",
+      "holds": [
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Personal data, including solely automated decisions",
+      "formats": "HTML, PDF",
+      "licence": "See the EUR-Lex legal notice",
+      "terms": "free",
+      "status": null,
+      "note": "The page read showed the title and metadata, not the body text, and linked no consolidated version. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "oecd-policy",
+      "name": "OECD.AI policy database",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://oecd.ai/en/dashboards/overview/policy",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "National AI policies and strategies: more than 1,000 initiatives from 69 countries, territories and the EU, browsable by country, instrument and target group.",
+      "group": "igo",
+      "holds": [
+        "policy-tracker"
+      ],
+      "reader": "read",
+      "updates": "Described as a live repository",
+      "cadence": "monthly-or-faster",
+      "covers": "69 countries, territories and the EU",
+      "formats": "Web dashboards",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "No download or API is named on the page read."
+    },
+    {
+      "id": "oecd-ai-principles",
+      "name": "OECD AI Principles (OECD/LEGAL/0449)",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The OECD Recommendation on Artificial Intelligence, adopted in 2019 and revised in 2024.",
+      "group": "igo",
+      "holds": [
+        "law"
+      ],
+      "reader": "partial",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Principles for trustworthy AI, for adhering governments",
+      "formats": "Web application",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The legal instruments site needs JavaScript and showed the reader no text. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "coe-ai-convention",
+      "name": "Council of Europe Framework Convention on AI",
+      "custodian": "Council of Europe",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.coe.int/en/web/artificial-intelligence/the-framework-convention-on-artificial-intelligence",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Council of Europe's treaty on AI and human rights, democracy and the rule of law: its principles, state obligations, scope and monitoring.",
+      "group": "igo",
+      "holds": [
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "States that sign and ratify it",
+      "formats": "HTML",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read gives no signature or ratification counts, and the Treaty Office status page returned an error. National defence is outside its scope."
+    },
+    {
+      "id": "unesco-ethics",
+      "name": "UNESCO Global AI Ethics and Governance Observatory",
+      "custodian": "UNESCO",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.unesco.org/ethics-ai/en",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Country profiles, the Recommendation on the Ethics of AI adopted by 193 countries, and a meta-analysis of 55 national readiness assessments.",
+      "group": "igo",
+      "holds": [
+        "policy-tracker",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "UNESCO member states",
+      "formats": "Web pages, reports",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Page dated 26 November 2026."
+    },
+    {
+      "id": "nist-ai-rmf",
+      "name": "NIST AI Resource Center: AI RMF and Playbook",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://airc.nist.gov/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The AI Risk Management Framework, its Playbook, profiles including the generative AI profile, crosswalks, a glossary and technical reports.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Voluntary risk management for organisations that build or use AI",
+      "formats": "HTML, PDF",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "The page says AI RMF 1.0 is being revised and the Playbook will follow. Page updated 2 October 2026. The page read does not mention agents."
+    },
+    {
+      "id": "iso-sc42",
+      "name": "ISO/IEC JTC 1/SC 42 catalogue",
+      "custodian": "ISO and IEC",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.iso.org/committee/6794475/x/catalogue/",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "ISO/IEC 42001"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The committee's list of AI standards and projects with their stage codes. 49 entries are marked as under development. The management system standard, ISO/IEC 42001, belongs to this committee.",
+      "group": "sdo",
+      "holds": [
+        "standards-catalogue"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "ISO and IEC standards on artificial intelligence",
+      "formats": "Filterable web table",
+      "licence": "ISO copyright; the standards are sold",
+      "terms": "restricted",
+      "status": "not-open",
+      "note": "No entry on the page read names AI agents. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "cen-jtc21",
+      "name": "CEN-CENELEC JTC 21: European AI standards",
+      "custodian": "CEN and CENELEC",
+      "jurisdiction": "eu",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.cencenelec.eu/areas-of-work/cen-cenelec-topics/artificial-intelligence/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The committee writing the harmonised standards meant to give a presumption of conformity with the AI Act. In development: a trustworthiness framework, risk management, a quality management system and conformity assessment.",
+      "group": "sdo",
+      "holds": [
+        "standards-catalogue"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "European standards supporting the AI Act",
+      "formats": "Web page",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read names no published standard and no dates."
+    },
+    {
+      "id": "ai-standards-hub",
+      "name": "AI Standards Hub: standards database",
+      "custodian": "AI Standards Hub",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://aistandardshub.org/ai-standards-search/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A searchable list of more than 400 AI-related standards, published or in development, filterable by domain, topic, type and issuing body.",
+      "group": "sdo",
+      "holds": [
+        "standards-catalogue"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI standards from many standards bodies",
+      "formats": "Web search",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Latest date on the page read: 14 April 2025. No export is offered."
+    },
+    {
+      "id": "iapp-tracker",
+      "name": "IAPP Global AI Law and Policy Tracker",
+      "custodian": "IAPP",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://iapp.org/resources/article/global-ai-legislation-tracker/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "A running summary of AI legislation and policy in a selected set of jurisdictions, as a web page and a PDF.",
+      "group": "civil",
+      "holds": [
+        "policy-tracker"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "A subset of jurisdictions worldwide",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Last updated 6 October 2026. The full content appears to need membership. It does not cover every jurisdiction."
+    },
+    {
+      "id": "ncsl-ai",
+      "name": "NCSL: state AI legislation",
+      "custodian": "National Conference of State Legislatures",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.ncsl.org/technology-and-communication/artificial-intelligence-2025-legislation",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A state-by-state table of AI bills with status, summary and policy tags.",
+      "group": "civil",
+      "holds": [
+        "policy-tracker"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "US state legislatures",
+      "formats": "Web table",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read is the 2025 session list and shows no last-updated date. It is long: about 387,000 characters."
+    },
+    {
+      "id": "ico-ai",
+      "name": "ICO guidance on AI and data protection",
+      "custodian": "Information Commissioner's Office",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/artificial-intelligence/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The UK regulator's guidance on AI and data protection, on explaining decisions made with AI, on subject access requests generated by AI, and a risk toolkit.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Organisations processing personal data with AI in the UK",
+      "formats": "HTML",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Page dated 11 November 2026. The hub does not list guidance on agentic AI."
+    },
+    {
+      "id": "ca-dadm",
+      "name": "Directive on Automated Decision-Making",
+      "custodian": "Treasury Board of Canada Secretariat",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.tbs-sct.canada.ca/pol/doc-eng.aspx?id=32592",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Canada's rules for automated decision systems in the federal government: an impact assessment before use, and requirements that scale with the impact level.",
+      "group": "gov",
+      "holds": [
+        "law"
+      ],
+      "reader": "refused",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Federal institutions in Canada",
+      "formats": "HTML",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The policy site rejected the reader's request, so this address was not confirmed. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "ca-aia",
+      "name": "Algorithmic Impact Assessment",
+      "custodian": "Treasury Board of Canada Secretariat",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai/algorithmic-impact-assessment.html",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The mandatory questionnaire that rates the impact level of an automated decision system under the Directive. Completed assessments are published on the Open Government Portal as PDFs in both official languages.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "code",
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Automated decision systems in Canada's federal government",
+      "formats": "Web questionnaire, PDF results",
+      "licence": "Open licence, not named on the page read; the tool's code is MIT",
+      "terms": "open",
+      "status": null,
+      "note": "Page modified 15 September 2026. The tool's source is at github.com/canada-ca/aia-eia-js, where it is described as a prototype."
+    },
+    {
+      "id": "au-dta-policy",
+      "name": "Policy for the responsible use of AI in government",
+      "custodian": "Digital Transformation Agency",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.digital.gov.au/policy/ai/policy",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Requires Australian Government agencies to name accountable officials and to publish AI transparency statements.",
+      "group": "gov",
+      "holds": [
+        "law",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Australian Government departments and agencies",
+      "formats": "HTML",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read shows version 1.1, effective 1 September 2024, and no central list of agency statements. The agency's AI policy index did not answer on the day, so check for a later version."
+    },
+    {
+      "id": "au-oaic-adm",
+      "name": "OAIC: automated decisions and privacy policies",
+      "custodian": "Office of the Australian Information Commissioner",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.oaic.gov.au/news/media-centre/new-resources-on-transparency-for-use-of-ai-and-automated-decision-making",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Resources on the duty, from 10 December 2026, to say in a privacy policy where a computer program makes or informs decisions that significantly affect a person's rights or interests.",
+      "group": "gov",
+      "holds": [
+        "guidance",
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Organisations and agencies bound by the Australian Privacy Principles",
+      "formats": "HTML, PDF fact sheets",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Guidance was released on 30 September 2026. The APP 1 guidelines page itself still showed its 2019 version to the reader."
+    },
+    {
+      "id": "sg-mgf-agentic",
+      "name": "Model AI Governance Framework for Agentic AI",
+      "custodian": "Infocomm Media Development Authority",
+      "jurisdiction": "sg",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.imda.gov.sg/assets/63438074-73f6-4dcc-a281-030f42642cf4.pdf",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Singapore's guide to deploying agents responsibly: assess and bound risks up front, keep humans meaningfully accountable, and add technical controls for planning, tools and protocols.",
+      "group": "gov",
+      "holds": [
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Organisations deploying agents, built in-house or bought",
+      "formats": "PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Launched 22 January 2026. Version 1.5 was published on 20 May 2026. Read through search results, not opened directly."
+    },
+    {
+      "id": "cppa-admt",
+      "name": "California rules on automated decisionmaking technology",
+      "custodian": "California Privacy Protection Agency",
+      "jurisdiction": "us-ca",
+      "located_in": "us",
+      "domain": "rules",
+      "url": "https://cppa.ca.gov/regulations/ccpa_updates.html",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Regulations giving consumers rights to access and opt out of a business's use of automated decisionmaking technology, with risk assessments and yearly cybersecurity audits for some businesses.",
+      "group": "gov",
+      "holds": [
+        "law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Businesses covered by the California Consumer Privacy Act",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Approved by the Office of Administrative Law on 22 September 2025 and effective 1 January 2026. The page read does not say when the automated decision duties start to apply."
+    },
+    {
+      "id": "opa",
+      "name": "Open Policy Agent and Rego",
+      "custodian": "Cloud Native Computing Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.openpolicyagent.org/docs",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [
+        "Rego"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A general-purpose policy engine and its declarative language, Rego. A way to write what a system may do as rules a machine can evaluate.",
+      "group": "projects",
+      "holds": [
+        "policy-language",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Authorisation and policy for software systems",
+      "formats": "Go source, binaries, Docker images",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "A CNCF graduated project."
+    },
+    {
+      "id": "cedar",
+      "name": "Cedar policy language",
+      "custodian": "Amazon Web Services",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://docs.cedarpolicy.com/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "Cedar"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A language for writing authorisation rules and getting an allow or deny decision from them.",
+      "group": "industry",
+      "holds": [
+        "policy-language"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Authorisation policy",
+      "formats": "HTML",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Language version 4.6 on the page read."
+    },
+    {
+      "id": "ietf-aipref",
+      "name": "IETF AI Preferences working group",
+      "custodian": "IETF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://datatracker.ietf.org/wg/aipref/about/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Standardising how a publisher states preferences about the collection and use of its content for AI: a vocabulary, a way to attach it to content, and a method for reconciling several preferences.",
+      "group": "sdo",
+      "holds": [
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Content owners' preferences for AI use",
+      "formats": "Internet-Drafts",
+      "licence": "See IETF Trust terms",
+      "terms": "free",
+      "status": null,
+      "note": "Active. The vocabulary and attachment drafts were both due to the IESG by 31 August 2026."
+    },
+    {
+      "id": "openai-model-spec",
+      "name": "OpenAI Model Spec",
+      "custodian": "OpenAI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://model-spec.openai.com/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "OpenAI's statement of how its models should behave, including whose instructions take precedence.",
+      "group": "industry",
+      "holds": [
+        "developer-rules"
+      ],
+      "reader": "partial",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "OpenAI models",
+      "formats": "HTML",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address redirects to a version dated 29 October 2026. The reader could not process that page, so the licence was not confirmed. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "anthropic-constitution",
+      "name": "Claude's constitution",
+      "custodian": "Anthropic",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://www.anthropic.com/constitution",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Anthropic's description of the values and behaviour it intends for Claude. It ranks four priorities: broadly safe, broadly ethical, compliant with Anthropic's guidelines and genuinely helpful, and covers hard constraints and human oversight.",
+      "group": "industry",
+      "holds": [
+        "developer-rules"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Claude models",
+      "formats": "HTML, PDF, ePub",
+      "licence": "CC0 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "No publication date on the page read."
+    },
+    {
+      "id": "metr-fsp",
+      "name": "Frontier AI safety policies index",
+      "custodian": "METR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "rules",
+      "url": "https://metr.org/fsp",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Links to the published frontier safety policies of 12 developers, often in several versions: Anthropic, OpenAI, Google DeepMind, Meta, Microsoft, Amazon, xAI, Nvidia, Magic, NAVER, G42 and Cohere.",
+      "group": "research",
+      "holds": [
+        "developer-rules"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "12 frontier AI developers",
+      "formats": "Links to PDFs and web pages",
+      "licence": "© METR, all rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "METR says that indexing a policy is not an endorsement of it."
+    },
+    {
+      "id": "mcp-spec",
+      "name": "Model Context Protocol specification",
+      "custodian": "Model Context Protocol project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://modelcontextprotocol.io/specification/latest",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "MCP",
+        "JSON-RPC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The protocol by which a model's host application reaches outside data and tools. Servers offer resources, prompts and tools over JSON-RPC 2.0.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "schema"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Hosts, clients and servers",
+      "formats": "Markdown, TypeScript schema on GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Schema version 2026-07-28, with stateless requests. The specification itself says tool descriptions should be treated as untrusted unless they come from a trusted server, and that it cannot enforce its own consent principles."
+    },
+    {
+      "id": "mcp-registry",
+      "name": "MCP Registry",
+      "custodian": "Model Context Protocol project",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://registry.modelcontextprotocol.io/",
+      "access": [
+        "API",
+        "Search"
+      ],
+      "standards": [
+        "MCP",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A catalogue of MCP servers for clients to discover, with an API.",
+      "group": "projects",
+      "holds": [
+        "registry"
+      ],
+      "reader": "partial",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Publicly listed MCP servers",
+      "formats": "Web list, JSON API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "In preview since 8 September 2025, with an API freeze at v0.1 announced on 24 October 2025; the repository warns of breaking changes or data resets. The server list did not load for the reader. Publishing verifies namespace ownership by GitHub login or a DNS or HTTP challenge."
+    },
+    {
+      "id": "a2a",
+      "name": "Agent2Agent (A2A) protocol",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://a2a-protocol.org/latest/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "A2A"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard for one agent to hand work to another, in which each agent describes itself in an Agent Card.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Communication between agents",
+      "formats": "HTML, SDKs on GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Specification version 1.0. The page says A2A is joining the Agentic AI Foundation. Latest blog post 1 October 2026."
+    },
+    {
+      "id": "agntcy",
+      "name": "AGNTCY",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://docs.agntcy.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "OASF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An agent directory service, the OASF schema for describing agents, identity, SLIM messaging, and observability and evaluation.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "schema",
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Discovery, description and messaging for agents",
+      "formats": "HTML, source on GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "llms-txt",
+      "name": "llms.txt",
+      "custodian": "llmstxt.org",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://llmstxt.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "llms.txt"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A proposal for a Markdown file at a site's root that tells a language model what the site holds and where its readable versions are.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Websites that want to be read by models",
+      "formats": "Markdown",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "A proposal by Jeremy Howard, not a standard. Published 3 September 2024; the page was modified on 28 November 2026. This register serves one."
+    },
+    {
+      "id": "agents-md",
+      "name": "AGENTS.md",
+      "custodian": "Agentic AI Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://agents.md/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "AGENTS.md"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open format for a file of instructions to coding agents, described as a README for agents. Plain Markdown with no required fields.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Software repositories",
+      "formats": "Markdown",
+      "licence": "See LF Projects terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page reports use in more than 60,000 open-source projects. Stewarded by the Agentic AI Foundation under the Linux Foundation."
+    },
+    {
+      "id": "utcp",
+      "name": "Universal Tool Calling Protocol (UTCP)",
+      "custodian": "UTCP contributors",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.utcp.io",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "UTCP",
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A standard for agents to discover tools and call them directly over the tools' own protocols, described in a JSON manual, with no wrapper server.",
+      "group": "projects",
+      "holds": [
+        "specification",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Tool discovery and calling",
+      "formats": "HTML, Python, TypeScript and Go on GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.1, last updated 30 November 2025. The API reference is under MPL-2.0."
+    },
+    {
+      "id": "openapi",
+      "name": "OpenAPI Specification",
+      "custodian": "OpenAPI Initiative",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://spec.openapis.org/oas/latest.html",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The standard way to describe an HTTP API so that software, including an agent, can call it.",
+      "group": "sdo",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Descriptions of HTTP APIs",
+      "formats": "HTML; descriptions in JSON or YAML",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 3.2.1, dated 10 September 2026."
+    },
+    {
+      "id": "schema-org",
+      "name": "Schema.org vocabulary",
+      "custodian": "Schema.org",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://schema.org/docs/developers.html",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [
+        "JSON-LD",
+        "RDF"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The shared vocabulary for describing things on web pages, downloadable in JSON-LD, Turtle, RDF/XML and CSV.",
+      "group": "projects",
+      "holds": [
+        "schema"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Types and properties for web content",
+      "formats": "JSON-LD, Turtle, N-Triples, RDF/XML, CSV",
+      "licence": "See Schema.org terms",
+      "terms": "free",
+      "status": null,
+      "note": "Version 30.1, dated 16 September 2026. standards.nexus lists the same source."
+    },
+    {
+      "id": "wikidata",
+      "name": "Wikidata",
+      "custodian": "Wikimedia Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.wikidata.org/wiki/Wikidata:Data_access",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "SPARQL",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A free knowledge base of structured facts, reachable by SPARQL, REST and Action APIs, a change stream and full dumps.",
+      "group": "projects",
+      "holds": [
+        "knowledge-graph"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "General knowledge, maintained by volunteers",
+      "formats": "JSON, RDF, Turtle, N-Triples, JSON-LD",
+      "licence": "CC0",
+      "terms": "open",
+      "status": null,
+      "note": "Asks for a proper User-Agent header and respect for 429 responses. Its interfaces carry no stability guarantee."
+    },
+    {
+      "id": "data-commons",
+      "name": "Data Commons",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://docs.datacommons.org/",
+      "access": [
+        "API",
+        "Download"
+      ],
+      "standards": [
+        "REST",
+        "MCP",
+        "SDMX"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A knowledge graph of public statistics from many sources, with a REST API, a Python client, CSV downloads and an MCP server.",
+      "group": "industry",
+      "holds": [
+        "knowledge-graph",
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Statistical observations from public sources worldwide",
+      "formats": "JSON, CSV, SDMX 3.0",
+      "licence": "See Google terms",
+      "terms": "free",
+      "status": null,
+      "note": "Page updated 16 November 2026. Its documentation points agents to an llms.txt."
+    },
+    {
+      "id": "aaif",
+      "name": "Agentic AI Foundation",
+      "custodian": "Linux Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://aaif.io/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Linux Foundation's neutral home for open agent projects. Its page names Agent Router, an open-source AI gateway, and mentions MCP, goose and AGENTS.md.",
+      "group": "projects",
+      "holds": [
+        "registry"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Open-source agent projects",
+      "formats": "Web pages",
+      "licence": "See Linux Foundation policies",
+      "terms": "free",
+      "status": null,
+      "note": "Latest blog post 25 November 2026. The page read does not list members or say which projects it hosts."
+    },
+    {
+      "id": "agentic-commerce",
+      "name": "Agentic Commerce Protocol",
+      "custodian": "OpenAI and Stripe",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.agenticcommerce.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "MCP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard for purchases carried out between a buyer, the buyer's agent and a business.",
+      "group": "industry",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Checkout and payment by agents",
+      "formats": "HTML, specification on GitHub",
+      "licence": "Apache 2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ucp",
+      "name": "Universal Commerce Protocol (UCP)",
+      "custodian": "UCP Authors",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://ucp.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "REST",
+        "JSON-RPC"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open standard of building blocks for commerce between platforms, agents and businesses.",
+      "group": "industry",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Commerce carried out by agents",
+      "formats": "HTML, JSON examples, GitHub",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": "By the page's account, co-developed with Google, Shopify, Amazon, Microsoft, Stripe and others."
+    },
+    {
+      "id": "x402",
+      "name": "x402",
+      "custodian": "x402 Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.x402.org/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "HTTP 402"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A payment standard built on the HTTP 402 status code, so that a client, including an agent, can pay a server for a request, mainly in stablecoins on EVM chains and Solana.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Payments over HTTP",
+      "formats": "HTML, GitHub",
+      "licence": "See LF Projects terms",
+      "terms": "free",
+      "status": null,
+      "note": "The page says it has processed millions of transactions and gives no figure."
+    },
+    {
+      "id": "w3c-agent-protocol",
+      "name": "W3C AI Agent Protocol community group",
+      "custodian": "W3C",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "context",
+      "url": "https://www.w3.org/community/agentprotocol/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A community group drafting open protocols for agents to discover, identify and work with each other across the web.",
+      "group": "sdo",
+      "holds": [
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agent discovery and collaboration on the web",
+      "formats": "Web pages, GitHub",
+      "licence": "W3C Community Contributor License Agreement",
+      "terms": "free",
+      "status": null,
+      "note": "289 participants. The latest post on the page is dated 20 June 2025. A community group is not W3C standards-track work."
+    },
+    {
+      "id": "hf-hub",
+      "name": "Hugging Face Hub API",
+      "custodian": "Hugging Face",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://huggingface.co/docs/hub/api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "Open endpoints for the models, datasets and Spaces on the Hub, with an OpenAPI description and Python and JavaScript clients.",
+      "group": "industry",
+      "holds": [
+        "model-metadata"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Models and datasets hosted on the Hub",
+      "formats": "JSON API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Rate limits apply, and some endpoints need a paid plan."
+    },
+    {
+      "id": "epoch",
+      "name": "Epoch AI data",
+      "custodian": "Epoch AI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://epoch.ai/data",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Datasets on more than 3,700 AI models, benchmark results, compute, companies and data centres, with 16 data explorers.",
+      "group": "research",
+      "holds": [
+        "model-metadata",
+        "benchmark-results",
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Notable AI models and the resources behind them",
+      "formats": "CSV, XLSX, ZIP",
+      "licence": "Creative Commons Attribution",
+      "terms": "open",
+      "status": null,
+      "note": "Latest dataset update on the day: 30 November 2026."
+    },
+    {
+      "id": "ai-index",
+      "name": "Stanford AI Index",
+      "custodian": "Stanford HAI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://hai.stanford.edu/ai-index",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A yearly report that tracks AI through data. The 2026 report is the latest.",
+      "group": "research",
+      "holds": [
+        "statistics"
+      ],
+      "reader": "read",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "AI research, performance, economy and policy worldwide",
+      "formats": "Web report",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read gives no licence and no link to the data."
+    },
+    {
+      "id": "helm",
+      "name": "HELM",
+      "custodian": "Stanford CRFM",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://crfm.stanford.edu/helm/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Holistic Evaluation of Language Models: a living benchmark that publishes its results and analysis on the web.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Language models across many scenarios and metrics",
+      "formats": "Web leaderboards",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read names no licence and no release date."
+    },
+    {
+      "id": "metr-horizons",
+      "name": "METR time horizons",
+      "custodian": "METR",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://metr.org/time-horizons/",
+      "access": [
+        "Download",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "For each model measured, the length of task, in human-expert time, at which an agent is predicted to succeed 50% or 80% of the time.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Frontier models on software, machine learning and cybersecurity tasks",
+      "formats": "Interactive chart, YAML data, analysis code",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": "stale",
+      "note": "The page says it is no longer actively updated: last updated 8 September 2026, newest model added 8 May 2026. Measurements above 16 hours are unreliable."
+    },
+    {
+      "id": "swe-bench",
+      "name": "SWE-bench",
+      "custodian": "SWE-bench team",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.swebench.com/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Leaderboards for agents fixing real software issues: Verified, Multimodal, Multilingual, Lite, Full and Bash Only.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Coding agents on issues from open-source repositories",
+      "formats": "Web leaderboards, datasets on Hugging Face",
+      "licence": "© SWE-bench team, all rights reserved",
+      "terms": "free",
+      "status": null,
+      "note": "Latest update on the page read: May 2026."
+    },
+    {
+      "id": "lmarena",
+      "name": "LMArena leaderboard",
+      "custodian": "LMArena",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://lmarena.ai/leaderboard",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Rankings of models across text, web development, vision, image, video and search arenas.",
+      "group": "industry",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Within hours",
+      "cadence": "monthly-or-faster",
+      "covers": "Models submitted to the arenas",
+      "formats": "Web leaderboards",
+      "licence": "See terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "No dataset is linked from the page read."
+    },
+    {
+      "id": "ailuminate",
+      "name": "MLCommons AILuminate",
+      "custodian": "MLCommons",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://mlcommons.org/ailuminate/",
+      "access": [
+        "Search",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Consensus-governed AI risk benchmarks: Safety, with 12 hazard categories, and Jailbreak, with 11.",
+      "group": "projects",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI systems tested for safety and jailbreak resistance",
+      "formats": "Results pages",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Safety 1.2.1 and Jailbreak 1.1. The released benchmarks do not cover agentic systems; agent benchmarks are in development. MLCommons does not certify systems."
+    },
+    {
+      "id": "inspect",
+      "name": "Inspect and Inspect Evals",
+      "custodian": "UK AI Security Institute",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://inspect.aisi.org.uk/",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open-source framework for evaluating frontier models and agents, with more than 200 ready-made evaluations.",
+      "group": "gov",
+      "holds": [
+        "evaluation-tools",
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Model and agent evaluations",
+      "formats": "Python package, GitHub",
+      "licence": "See the repository licence",
+      "terms": "free",
+      "status": null,
+      "note": "Built by the AI Security Institute and Meridian Labs."
+    },
+    {
+      "id": "arc-prize",
+      "name": "ARC Prize leaderboard",
+      "custodian": "ARC Prize Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://arcprize.org/leaderboard",
+      "access": [
+        "Download",
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Scores on ARC-AGI-1, 2 and 3 for 127 models, set against cost per task.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "127 models on abstract reasoning tasks",
+      "formats": "Sortable table, CSV",
+      "licence": "© ARC Prize, Inc.",
+      "terms": "free",
+      "status": null,
+      "note": "ARC Prize 2026 has closed, with results due on 4 December 2026. Preview results are unofficial."
+    },
+    {
+      "id": "artificial-analysis",
+      "name": "Artificial Analysis data API",
+      "custodian": "Artificial Analysis",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://artificialanalysis.ai/documentation",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": true,
+      "checked": "2026-11-30",
+      "description": "Model benchmark data through a free API.",
+      "group": "industry",
+      "holds": [
+        "benchmark-results",
+        "model-metadata"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Commercial and open models",
+      "formats": "JSON API",
+      "licence": "Free with attribution; see terms of use",
+      "terms": "free",
+      "status": null,
+      "note": "Needs an account and a key. A fuller commercial API is offered to partners."
+    },
+    {
+      "id": "forecastbench",
+      "name": "ForecastBench",
+      "custodian": "Forecasting Research Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.forecastbench.org/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A benchmark of how accurately language models forecast real events, against human comparison groups, on questions with no known answer when asked.",
+      "group": "research",
+      "holds": [
+        "benchmark-results"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Language models and human forecasters",
+      "formats": "Leaderboard, datasets",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "The only source in this edition that scores stated forecasts against what then happened."
+    },
+    {
+      "id": "hal",
+      "name": "Holistic Agent Leaderboard (HAL)",
+      "custodian": "Princeton University",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://hal.cs.princeton.edu/",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An independent leaderboard for agents on nine benchmarks that reports cost beside accuracy, with full traces and an open-source harness.",
+      "group": "research",
+      "holds": [
+        "benchmark-results",
+        "evaluation-tools"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Agents across nine benchmarks",
+      "formats": "Web leaderboards, encrypted traces, GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": "stale",
+      "note": "New-model updates are paused while the team works on reliability; the newest entries are from September 2025. Traces are published encrypted, with a script to decrypt them."
+    },
+    {
+      "id": "anthropic-transparency",
+      "name": "Anthropic Transparency Hub",
+      "custodian": "Anthropic",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://www.anthropic.com/transparency",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Model reports with safety summaries for Claude models, links to full system cards, and Anthropic's voluntary commitments.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Claude models",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Updated 2 October 2026."
+    },
+    {
+      "id": "openai-evals-hub",
+      "name": "OpenAI safety evaluations hub",
+      "custodian": "OpenAI",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://openai.com/safety/evaluations-hub/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "OpenAI's published safety evaluation results for its models.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "failed",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "OpenAI models",
+      "formats": "Web page",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address returned an error to the reader on the day. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "gdm-model-cards",
+      "name": "Google DeepMind model cards",
+      "custodian": "Google DeepMind",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://deepmind.google/models/model-cards/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Model cards for Gemini, the generative media models, Gemini Robotics and the Gemma open models.",
+      "group": "industry",
+      "holds": [
+        "system-cards"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Google's published models",
+      "formats": "HTML, PDF",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Latest card updated 18 November 2026. Moved from modelcards.withgoogle.com."
+    },
+    {
+      "id": "oecd-catalogue",
+      "name": "OECD catalogue of tools and metrics for trustworthy AI",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://oecd.ai/en/catalogue/overview",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A browsable catalogue of tools and metrics for building and checking trustworthy AI systems.",
+      "group": "igo",
+      "holds": [
+        "evaluation-tools"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Tools and metrics submitted from many countries",
+      "formats": "Web catalogue",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The OECD says listed tools are not vetted or endorsed."
+    },
+    {
+      "id": "ai-verify",
+      "name": "AI Verify Foundation",
+      "custodian": "AI Verify Foundation",
+      "jurisdiction": "sg",
+      "located_in": null,
+      "domain": "evaluation",
+      "url": "https://aiverifyfoundation.sg/",
+      "access": [
+        "Repository",
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open-source AI testing framework and toolkit, Project Moonshot, a global assurance sandbox and agentic testing guidelines.",
+      "group": "projects",
+      "holds": [
+        "evaluation-tools",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Testing of AI systems, including agents",
+      "formats": "Web pages, GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Page modified 25 November 2026."
+    },
+    {
+      "id": "aiid",
+      "name": "AI Incident Database",
+      "custodian": "Responsible AI Collaborative",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://incidentdatabase.ai/",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An index of real-world harms and near-harms from AI systems, built from public reports and open to submissions, with a link to download the complete database.",
+      "group": "civil",
+      "holds": [
+        "incidents"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Publicly reported AI incidents worldwide",
+      "formats": "Web search, full database download",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Latest report on the day: 28 November 2026."
+    },
+    {
+      "id": "oecd-aim",
+      "name": "OECD AI Incidents and Hazards Monitor",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://oecd.ai/en/incidents",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "About 19,470 incidents and hazards gathered automatically from news coverage, searchable by date, place, industry and harm, with results to download.",
+      "group": "igo",
+      "holds": [
+        "incidents"
+      ],
+      "reader": "read",
+      "updates": "Daily",
+      "cadence": "monthly-or-faster",
+      "covers": "AI incidents and hazards reported in the news worldwide",
+      "formats": "Web search, downloadable results",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Marked beta. The classifications are generated by AI, and each entry may cite several articles."
+    },
+    {
+      "id": "aiaaic",
+      "name": "AIAAIC Repository",
+      "custodian": "AIAAIC",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://www.aiaaic.org/aiaaic-repository",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A public list of incidents and controversies involving AI, algorithms and automation.",
+      "group": "civil",
+      "holds": [
+        "incidents"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Incidents and controversies worldwide",
+      "formats": "Web list",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read lists incidents by title and names no licence or download."
+    },
+    {
+      "id": "mit-risk-repo",
+      "name": "MIT AI Risk Repository",
+      "custodian": "MIT FutureTech",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://airisk.mit.edu/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "More than 1,700 AI risks drawn from 65 frameworks, with companion resources: an incident tracker, a governance mapping and 2,206 mitigations from 47 frameworks.",
+      "group": "research",
+      "holds": [
+        "risk-taxonomy"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Risks named in published AI risk frameworks",
+      "formats": "Web database",
+      "licence": "CC BY 4.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "mitre-atlas",
+      "name": "MITRE ATLAS",
+      "custodian": "MITRE",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://atlas.mitre.org/",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A knowledge base of adversary tactics and techniques against AI systems, with case studies and mitigations.",
+      "group": "research",
+      "holds": [
+        "risk-taxonomy",
+        "vulnerabilities"
+      ],
+      "reader": "partial",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Attacks on AI-enabled systems",
+      "formats": "Web application",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The site is a script-only application and showed the reader only its title. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "owasp-genai",
+      "name": "OWASP GenAI Security Project",
+      "custodian": "OWASP Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://genai.owasp.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The Top 10 for LLM Applications, the Top 10 for Agentic Applications 2026 and guidance on securing agentic applications.",
+      "group": "projects",
+      "holds": [
+        "risk-taxonomy",
+        "guidance"
+      ],
+      "reader": "read",
+      "updates": "Quarterly round-ups",
+      "cadence": "quarterly",
+      "covers": "Security risks of LLM and agentic applications",
+      "formats": "Web pages, downloads",
+      "licence": "CC BY-SA 4.0",
+      "terms": "open",
+      "status": null,
+      "note": "Latest releases: Top 10 for LLM Applications 2026 on 1 September 2026, and an exploit round-up for the third quarter on 8 October 2026."
+    },
+    {
+      "id": "avid",
+      "name": "AI Vulnerability Database (AVID)",
+      "custodian": "AI Risk and Vulnerability Alliance",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://avidml.org/",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "An open database of failure modes and evaluation examples for general-purpose AI systems.",
+      "group": "civil",
+      "holds": [
+        "vulnerabilities"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Failure modes of general-purpose AI",
+      "formats": "Web database, GitHub",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "osv",
+      "name": "OSV: open source vulnerabilities",
+      "custodian": "Google",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://osv.dev/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OSV",
+        "REST"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A vulnerability database covering 41 package ecosystems, queried by package version or commit. A check on the software an agent is about to install or run.",
+      "group": "projects",
+      "holds": [
+        "vulnerabilities"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Open-source packages in 41 ecosystems",
+      "formats": "JSON API in the OpenSSF OSV schema",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "ai-safety-report",
+      "name": "International AI Safety Report",
+      "custodian": "UK Department for Science, Innovation and Technology",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://internationalaisafetyreport.org/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A review of the science on the capabilities and risks of general-purpose AI, led by Yoshua Bengio and backed by more than 30 countries and international organisations.",
+      "group": "igo",
+      "holds": [
+        "risk-taxonomy"
+      ],
+      "reader": "read",
+      "updates": "Annual, with key updates",
+      "cadence": "annual",
+      "covers": "General-purpose AI systems",
+      "formats": "HTML, PDF, in the six official UN languages",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "2026 edition published 3 February 2026."
+    },
+    {
+      "id": "gwu-dail",
+      "name": "Database of AI Litigation",
+      "custodian": "George Washington University",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://blogs.gwu.edu/law-eti/ai-litigation-database/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Ongoing and completed court cases about AI, followed from the complaint onward whether or not a decision is published.",
+      "group": "research",
+      "holds": [
+        "case-law"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI-related litigation",
+      "formats": "Web search",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "Run by the Ethical Tech Initiative. Advanced features need JavaScript."
+    },
+    {
+      "id": "nist-ai-100-2",
+      "name": "NIST AI 100-2: adversarial machine learning",
+      "custodian": "NIST",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://csrc.nist.gov/pubs/ai/100/2/e2025/final",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A taxonomy and terminology of attacks on machine learning systems and their mitigations.",
+      "group": "gov",
+      "holds": [
+        "risk-taxonomy"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Attacks on predictive and generative AI",
+      "formats": "PDF, HTML",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "2025 edition, published 24 March 2025. A related draft, SP 2400-102 E2026, is listed."
+    },
+    {
+      "id": "nhtsa-sgo",
+      "name": "NHTSA Standing General Order crash reports",
+      "custodian": "National Highway Traffic Safety Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://www.nhtsa.gov/laws-regulations/standing-general-order-crash-reporting",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Crash reports that manufacturers and operators must file for vehicles with automated driving systems or Level 2 driver assistance, as CSV files with a data dictionary.",
+      "group": "gov",
+      "holds": [
+        "incidents"
+      ],
+      "reader": "read",
+      "updates": "Monthly",
+      "cadence": "monthly-or-faster",
+      "covers": "Reportable crashes in the United States",
+      "formats": "CSV, PDF definitions, dashboards",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "Data through 15 October 2026. Counts are not normalised by exposure, and reports can be incomplete, duplicated or redacted."
+    },
+    {
+      "id": "robodebt",
+      "name": "Royal Commission into the Robodebt Scheme",
+      "custodian": "Commonwealth of Australia",
+      "jurisdiction": "au",
+      "located_in": null,
+      "domain": "incidents",
+      "url": "https://robodebt.royalcommission.gov.au/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The final report of the inquiry into Australia's automated welfare debt-raising scheme, presented on 7 July 2023.",
+      "group": "gov",
+      "holds": [
+        "inquiry"
+      ],
+      "reader": "read",
+      "updates": "Closed record",
+      "cadence": "irregular",
+      "covers": "One automated decision scheme, examined in full",
+      "formats": "Online report, video",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The Commission has concluded and the report remains online. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "uk-atrs",
+      "name": "UK algorithmic transparency records",
+      "custodian": "UK Government",
+      "jurisdiction": "gb",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.gov.uk/algorithmic-transparency-records",
+      "access": [
+        "Search"
+      ],
+      "standards": [
+        "Atom"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "157 records in which UK public bodies describe the algorithmic tools they use in decisions, each on its own page, with an Atom feed.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Algorithmic tools in the UK public sector",
+      "formats": "Web pages, Atom feed",
+      "licence": "Open Government Licence v3.0",
+      "terms": "open",
+      "status": null,
+      "note": "Latest record 19 November 2026. No bulk download is offered."
+    },
+    {
+      "id": "nl-algorithm-register",
+      "name": "Dutch Algorithm Register",
+      "custodian": "Government of the Netherlands",
+      "jurisdiction": "nl",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://algoritmes.overheid.nl/en",
+      "access": [
+        "Search",
+        "API"
+      ],
+      "standards": [
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "1,676 algorithms used by Dutch public bodies, searchable, with an API.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Algorithms used by Dutch government organisations",
+      "formats": "Web search, API",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "us-ai-use-cases",
+      "name": "US federal AI use case inventory, 2024",
+      "custodian": "Office of Management and Budget",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://github.com/ombegov/2024-Federal-AI-Use-Case-Inventory",
+      "access": [
+        "Repository",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Consolidated inventories from 41 agencies: 2,133 use cases, 351 of them marked as rights- or safety-impacting.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Annual",
+      "cadence": "annual",
+      "covers": "AI use cases reported by US federal agencies",
+      "formats": "CSV, XLS",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "As of 23 January 2025. The page read links no later inventory."
+    },
+    {
+      "id": "ca-ai-register",
+      "name": "Government of Canada AI Register",
+      "custodian": "Treasury Board of Canada Secretariat",
+      "jurisdiction": "ca",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.canada.ca/en/government/system/digital-government/digital-government-innovations/responsible-use-ai.html",
+      "access": [
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A register of AI systems in use across the Government of Canada, published on the open.canada.ca data portal.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI systems in Canada's federal government",
+      "formats": "Open data portal",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "This address is the Treasury Board page that links the register; the register's own address was not opened. Page modified 18 November 2026."
+    },
+    {
+      "id": "oecd-hiroshima",
+      "name": "Hiroshima AI Process reporting framework",
+      "custodian": "OECD",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://transparency.oecd.ai/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Voluntary reports from organisations developing advanced AI, filed under the G7 Hiroshima AI Process.",
+      "group": "igo",
+      "holds": [
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Developers of advanced AI systems",
+      "formats": "Web reports",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The page read does not say how many organisations have reported."
+    },
+    {
+      "id": "fmti",
+      "name": "Foundation Model Transparency Index",
+      "custodian": "Stanford CRFM",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://crfm.stanford.edu/fmti/December-2025/index.html",
+      "access": [
+        "Search",
+        "Repository"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Scores 13 foundation model developers on 100 transparency indicators. The mean score is 41.",
+      "group": "research",
+      "holds": [
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "13 foundation model developers",
+      "formats": "Web pages, data on GitHub, PDF paper",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "December 2025 edition. Earlier editions: October 2023 and May 2024."
+    },
+    {
+      "id": "fli-safety-index",
+      "name": "FLI AI Safety Index",
+      "custodian": "Future of Life Institute",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://futureoflife.org/ai-safety-index/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": null,
+      "description": "Grades of leading AI developers on their safety practices.",
+      "group": "civil",
+      "holds": [
+        "transparency-reports"
+      ],
+      "reader": "failed",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Leading AI developers",
+      "formats": "Web page, PDF",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address returned an error to the reader on the day. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "mit-agent-index",
+      "name": "AI Agent Index",
+      "custodian": "MIT",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://aiagentindex.mit.edu/",
+      "access": [
+        "Search"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Documents the origins, design, capabilities and safety features of 30 prominent agents.",
+      "group": "research",
+      "holds": [
+        "system-register",
+        "transparency-reports"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "30 deployed agents",
+      "formats": "Web pages, paper",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "2025 edition. Its headline finding is that developers share far more about capabilities than about safety practices: 4 of 13 high-autonomy agents disclose agentic safety evaluations."
+    },
+    {
+      "id": "c2pa",
+      "name": "C2PA specification",
+      "custodian": "Coalition for Content Provenance and Authenticity",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://spec.c2pa.org/specifications/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "C2PA"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "The technical specification for signed provenance attached to media: who made or changed a file, and with what.",
+      "group": "sdo",
+      "holds": [
+        "provenance-format"
+      ],
+      "reader": "partial",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Provenance of images, video, audio and documents",
+      "formats": "HTML",
+      "licence": "Not confirmed",
+      "terms": "free",
+      "status": null,
+      "note": "The address redirects to version 2.5, and the redirect page showed the reader nothing else. Part of this description is from general knowledge, because the page read said little."
+    },
+    {
+      "id": "w3c-prov",
+      "name": "W3C PROV",
+      "custodian": "W3C",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.w3.org/TR/prov-overview/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "PROV"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A family of twelve documents defining a model for provenance and its serialisations, PROV-O, PROV-N and PROV-XML.",
+      "group": "sdo",
+      "holds": [
+        "provenance-format"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Provenance of data and things on the web",
+      "formats": "HTML",
+      "licence": "See W3C document use rules",
+      "terms": "free",
+      "status": null,
+      "note": "A Working Group Note dated 30 April 2013."
+    },
+    {
+      "id": "otel-genai",
+      "name": "OpenTelemetry GenAI semantic conventions",
+      "custodian": "OpenTelemetry",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://opentelemetry.io/docs/specs/semconv/gen-ai/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "OpenTelemetry",
+        "MCP"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Shared names for the telemetry of model calls, agent spans, tool use, events and metrics, with pages for MCP and for individual providers.",
+      "group": "projects",
+      "holds": [
+        "telemetry-format"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Traces, events and metrics from AI applications",
+      "formats": "HTML, GitHub",
+      "licence": "CC BY 4.0 for the documentation",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.45.0 on the page read, which is marked as moved: the conventions now live in a separate semantic-conventions-genai repository."
+    },
+    {
+      "id": "ietf-scitt",
+      "name": "IETF SCITT working group",
+      "custodian": "IETF",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://datatracker.ietf.org/wg/scitt/about/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "SCITT",
+        "COSE"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Supply Chain Integrity, Transparency and Trust: building blocks for a transparent registry of signed statements and the proofs that come back from it.",
+      "group": "sdo",
+      "holds": [
+        "specification",
+        "drafts"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Signed statements about artefacts, and who can check them",
+      "formats": "RFCs, Internet-Drafts, GitHub",
+      "licence": "See IETF Trust terms",
+      "terms": "free",
+      "status": null,
+      "note": "Active. RFC 9943, the architecture, and RFC 9942, the countersigning format, are published, and a REST API is marked done."
+    },
+    {
+      "id": "sigstore-rekor",
+      "name": "Sigstore Rekor transparency log",
+      "custodian": "Sigstore",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://docs.sigstore.dev/logging/overview/",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "Sigstore",
+        "REST"
+      ],
+      "key_required": null,
+      "checked": "2026-11-30",
+      "description": "A public, tamper-resistant ledger of signed software supply-chain metadata, with an API and a command-line tool to add entries, check inclusion proofs and verify the log.",
+      "group": "projects",
+      "holds": [
+        "transparency-log"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Signatures and attestations recorded by maintainers and build systems",
+      "formats": "REST API, command-line tool",
+      "licence": "Not stated on the page read",
+      "terms": "free",
+      "status": null,
+      "note": "The public instance has a 99.5% availability objective."
+    },
+    {
+      "id": "slsa",
+      "name": "SLSA",
+      "custodian": "Open Source Security Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://slsa.dev/",
+      "access": [
+        "Documents",
+        "Repository"
+      ],
+      "standards": [
+        "SLSA"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A framework of controls that prevent tampering and improve the integrity of software as it is built and released.",
+      "group": "projects",
+      "holds": [
+        "specification"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "How software artefacts are produced",
+      "formats": "HTML, GitHub",
+      "licence": "Community Specification License 1.0",
+      "terms": "open",
+      "status": null,
+      "note": "Version 1.2 is listed first on the page read."
+    },
+    {
+      "id": "model-signing",
+      "name": "Sigstore model transparency",
+      "custodian": "Sigstore",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://github.com/sigstore/model-transparency",
+      "access": [
+        "Repository"
+      ],
+      "standards": [
+        "Sigstore"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Tools to sign and verify machine learning models, so the model behind a decision can be checked against what its publisher released.",
+      "group": "projects",
+      "holds": [
+        "code"
+      ],
+      "reader": "read",
+      "updates": "Continuous",
+      "cadence": "monthly-or-faster",
+      "covers": "Machine learning model files",
+      "formats": "Python package; Sigstore bundles in JSON",
+      "licence": "Apache-2.0",
+      "terms": "open",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "cyclonedx-mlbom",
+      "name": "CycloneDX ML-BOM",
+      "custodian": "OWASP Foundation",
+      "jurisdiction": "int",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://cyclonedx.org/capabilities/mlbom/",
+      "access": [
+        "Documents"
+      ],
+      "standards": [
+        "CycloneDX",
+        "ECMA-424"
+      ],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "A bill of materials for AI systems: the models, datasets, configurations and provenance behind them.",
+      "group": "projects",
+      "holds": [
+        "provenance-format"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "Components of AI and machine learning systems",
+      "formats": "HTML",
+      "licence": "© OWASP Foundation",
+      "terms": "free",
+      "status": null,
+      "note": null
+    },
+    {
+      "id": "fda-ai-devices",
+      "name": "FDA list of AI-enabled medical devices",
+      "custodian": "US Food and Drug Administration",
+      "jurisdiction": "us",
+      "located_in": null,
+      "domain": "records",
+      "url": "https://www.fda.gov/medical-devices/software-medical-device-samd/artificial-intelligence-enabled-medical-devices",
+      "access": [
+        "Search",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "checked": "2026-11-30",
+      "description": "Medical devices authorised for the US market that use AI, with decision date, submission number, company and panel.",
+      "group": "gov",
+      "holds": [
+        "system-register"
+      ],
+      "reader": "read",
+      "updates": "Irregular",
+      "cadence": "irregular",
+      "covers": "AI-enabled medical devices marketed in the United States",
+      "formats": "Table, CSV, Excel, XML",
+      "licence": "US Government work",
+      "terms": "open",
+      "status": null,
+      "note": "Updated 4 September 2026. The page says that under EO 14434, Super Intelligence (SI) is replacing Artificial Intelligence (AI) in FDA content, and that FDA will explore tagging devices built on large language models."
+    }
+  ]
+}

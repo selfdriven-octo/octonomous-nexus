@@ -1,0 +1,286 @@
+{
+  "name": "octonomous.nexus",
+  "edition": "International",
+  "version": "1.0.0",
+  "checked": "2026-11-30",
+  "description": "Standards and protocols named in the standards field of one or more sources, with the ids of those sources.",
+  "count": 41,
+  "standards": [
+    {
+      "standard": "A2A",
+      "sources": [
+        "ap2",
+        "a2a"
+      ]
+    },
+    {
+      "standard": "ACDC",
+      "sources": [
+        "acdc-spec",
+        "keripy",
+        "gleif-vlei",
+        "vlei-schemas"
+      ]
+    },
+    {
+      "standard": "AGENTS.md",
+      "sources": [
+        "agents-md"
+      ]
+    },
+    {
+      "standard": "AP2",
+      "sources": [
+        "ap2"
+      ]
+    },
+    {
+      "standard": "Atom",
+      "sources": [
+        "uk-atrs"
+      ]
+    },
+    {
+      "standard": "C2PA",
+      "sources": [
+        "c2pa"
+      ]
+    },
+    {
+      "standard": "Cedar",
+      "sources": [
+        "cedar"
+      ]
+    },
+    {
+      "standard": "CESR",
+      "sources": [
+        "keri-spec"
+      ]
+    },
+    {
+      "standard": "COSE",
+      "sources": [
+        "ietf-scitt"
+      ]
+    },
+    {
+      "standard": "CycloneDX",
+      "sources": [
+        "cyclonedx-mlbom"
+      ]
+    },
+    {
+      "standard": "DID",
+      "sources": [
+        "w3c-did",
+        "w3c-did-methods"
+      ]
+    },
+    {
+      "standard": "ECMA-424",
+      "sources": [
+        "cyclonedx-mlbom"
+      ]
+    },
+    {
+      "standard": "ELI",
+      "sources": [
+        "eu-ai-act",
+        "gdpr"
+      ]
+    },
+    {
+      "standard": "ERC-8004",
+      "sources": [
+        "erc-8004"
+      ]
+    },
+    {
+      "standard": "HTTP 402",
+      "sources": [
+        "x402"
+      ]
+    },
+    {
+      "standard": "IPEX",
+      "sources": [
+        "acdc-spec"
+      ]
+    },
+    {
+      "standard": "ISO 17442",
+      "sources": [
+        "gleif-vlei",
+        "gleif-lei-api"
+      ]
+    },
+    {
+      "standard": "ISO/IEC 42001",
+      "sources": [
+        "iso-sc42"
+      ]
+    },
+    {
+      "standard": "JSON-LD",
+      "sources": [
+        "schema-org"
+      ]
+    },
+    {
+      "standard": "JSON-RPC",
+      "sources": [
+        "mcp-spec",
+        "ucp"
+      ]
+    },
+    {
+      "standard": "KERI",
+      "sources": [
+        "keri-spec",
+        "acdc-spec",
+        "keripy",
+        "gleif-vlei",
+        "vlei-schemas"
+      ]
+    },
+    {
+      "standard": "llms.txt",
+      "sources": [
+        "llms-txt"
+      ]
+    },
+    {
+      "standard": "MCP",
+      "sources": [
+        "mcp-spec",
+        "mcp-registry",
+        "data-commons",
+        "agentic-commerce",
+        "otel-genai"
+      ]
+    },
+    {
+      "standard": "OASF",
+      "sources": [
+        "agntcy"
+      ]
+    },
+    {
+      "standard": "OAuth",
+      "sources": [
+        "openid4vc"
+      ]
+    },
+    {
+      "standard": "OpenAPI",
+      "sources": [
+        "utcp",
+        "openapi",
+        "hf-hub"
+      ]
+    },
+    {
+      "standard": "OpenID4VC",
+      "sources": [
+        "openid4vc"
+      ]
+    },
+    {
+      "standard": "OpenTelemetry",
+      "sources": [
+        "otel-genai"
+      ]
+    },
+    {
+      "standard": "OSV",
+      "sources": [
+        "osv"
+      ]
+    },
+    {
+      "standard": "PROV",
+      "sources": [
+        "w3c-prov"
+      ]
+    },
+    {
+      "standard": "RDF",
+      "sources": [
+        "schema-org"
+      ]
+    },
+    {
+      "standard": "Rego",
+      "sources": [
+        "opa"
+      ]
+    },
+    {
+      "standard": "REST",
+      "sources": [
+        "gleif-lei-api",
+        "mcp-registry",
+        "wikidata",
+        "data-commons",
+        "agentic-commerce",
+        "ucp",
+        "hf-hub",
+        "artificial-analysis",
+        "osv",
+        "nl-algorithm-register",
+        "sigstore-rekor"
+      ]
+    },
+    {
+      "standard": "SCITT",
+      "sources": [
+        "ietf-scitt"
+      ]
+    },
+    {
+      "standard": "SDMX",
+      "sources": [
+        "data-commons"
+      ]
+    },
+    {
+      "standard": "Sigstore",
+      "sources": [
+        "sigstore-rekor",
+        "model-signing"
+      ]
+    },
+    {
+      "standard": "SLSA",
+      "sources": [
+        "slsa"
+      ]
+    },
+    {
+      "standard": "SPARQL",
+      "sources": [
+        "wikidata"
+      ]
+    },
+    {
+      "standard": "SPIFFE",
+      "sources": [
+        "spiffe"
+      ]
+    },
+    {
+      "standard": "UTCP",
+      "sources": [
+        "utcp"
+      ]
+    },
+    {
+      "standard": "VC",
+      "sources": [
+        "w3c-vc",
+        "ap2"
+      ]
+    }
+  ]
+}
